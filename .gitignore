@@ -1,0 +1,62 @@
+.venv/
+__pycache__/
+.DS_Store
+
+
+# macOS system files
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python compiled and cached files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Local editor settings
+.vscode/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+profiles.yml
+.aws/
+*.pem
+*.key
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Local database artifacts
+*.duckdb
+*.duckdb.wal
+*.sqlite-wal
+*.sqlite-shm
+
+# Generated intermediate data
+data/bronze/
+data/silver/
+data/gold/
+
+# Private learning materials
+notebooks_learning/
+ANALYST_NOTES.md
+
+# Local environment snapshot
+/requirements-local.txt
+
+
+
+
