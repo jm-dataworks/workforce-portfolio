@@ -1,0 +1,3016 @@
+source_row_id,participant_id,age_at_intake,home_region,education_level,employment_at_intake
+1,P00001,999,South,High school,Unemployed
+2,P00002,999,Central,Some college,Full-time
+3,P00003,999,South,Some college,Unemployed
+4,P00004,999,North,High school,Unemployed
+5,P00005,999,North,Some college,Unemployed
+6,P00006,999,East,Less than high school,Unemployed
+7,P00007,999,East,Degree,Part-time
+8,P00008,999,East,Less than high school,Unemployed
+9,P00009,999,East,High school,Unemployed
+10,P00010,999,North,Some college,Unemployed
+11,P00011,999,East,Some college,Unemployed
+12,P00012,999,East,Some college,Part-time
+13,P00013,26,,Some college,Part-time
+14,P00014,19,,High school,Part-time
+15,P00015,36,,High school,Unemployed
+16,P00016,62,,Some college,Unemployed
+17,P00017,53,,Degree,Unemployed
+18,P00018,42,,Less than high school,Part-time
+19,P00019,40,,High school,Part-time
+20,P00020,50,,Degree,Unemployed
+21,P00021,64,,High school,Part-time
+22,P00022,42,,Some college,Unemployed
+23,P00023,38,South,unknown code,Unemployed
+24,P00024,31,West,unknown code,Part-time
+25,P00025,55,East,unknown code,Part-time
+26,P00026,37,North,unknown code,Part-time
+27,P00027,37,South,unknown code,Unemployed
+28,P00028,29,Central,unknown code,Full-time
+29,P00029,45,West,unknown code,Part-time
+30,P00030,53,Central,unknown code,Part-time
+31,P00031,62,North,unknown code,Unemployed
+32,P00032,41,North,unknown code,Part-time
+33,p00033 ,21,North,Degree,Unemployed
+34,p00034 ,19,Central,High school,Part-time
+35,p00035 ,42,North,Some college,Full-time
+36,p00036 ,50,South,Some college,Unemployed
+37,p00037 ,42,East,Some college,Unemployed
+38,p00038 ,22,North,High school,Full-time
+39,p00039 ,29,Central,Less than high school,Unemployed
+40,p00040 ,63,Central,Some college,Unemployed
+41,p00041 ,42,West,High school,Unemployed
+42,p00042 ,19,West,Less than high school,Unemployed
+43,p00043 ,59,West,Some college,Unemployed
+44,p00044 ,35,West,Degree,Part-time
+45,p00045 ,42,Central,High school,Unemployed
+46,p00046 ,56,West,Some college,Unemployed
+47,p00047 ,47,West,Some college,Unemployed
+48,p00048 ,44,West,Less than high school,Part-time
+49,p00049 ,47,Central,Some college,Full-time
+50,p00050 ,63,North,Some college,Unemployed
+51,P00051,64,West,High school,Unemployed
+52,P00052,22,North,High school,Unemployed
+53,P00053,28,North,Some college,Unemployed
+54,P00054,59,West,Some college,Unemployed
+55,P00055,60,South,Less than high school,Unemployed
+56,P00056,21,Central,Some college,Unemployed
+57,P00057,38,Central,High school,Unemployed
+58,P00058,27,West,Less than high school,Unemployed
+59,P00059,32,South,High school,Unemployed
+60,P00060,60,West,High school,Unemployed
+61,P00061,35,West,High school,Unemployed
+62,P00062,63,Central,High school,Unemployed
+63,P00063,46,South,Degree,Full-time
+64,P00064,30,East,High school,Unemployed
+65,P00065,18,Central,High school,Unemployed
+66,P00066,59,East,High school,Unemployed
+67,P00067,22,South,Less than high school,Unemployed
+68,P00068,57,East,High school,Unemployed
+69,P00069,51,North,High school,Unemployed
+70,P00070,43,North,High school,Unemployed
+71,P00071,31,East,Some college,Unemployed
+72,P00072,42,West,Less than high school,Unemployed
+73,P00073,26,Central,High school,Part-time
+74,P00074,39,North,High school,Part-time
+75,P00075,62,East,High school,Unemployed
+76,P00076,30,North,High school,Unemployed
+77,P00077,27,Central,High school,Unemployed
+78,P00078,64,Central,Some college,Unemployed
+79,P00079,47,North,Less than high school,Unemployed
+80,P00080,34,South,Degree,Unemployed
+81,P00081,45,West,Some college,Unemployed
+82,P00082,31,Central,Some college,Unemployed
+83,P00083,49,North,High school,Unemployed
+84,P00084,26,North,Some college,Unemployed
+85,P00085,25,West,Some college,Unemployed
+86,P00086,51,North,High school,Unemployed
+87,P00087,44,South,Degree,Part-time
+88,P00088,52,West,Some college,Unemployed
+89,P00089,28,East,Less than high school,Unemployed
+90,P00090,54,Central,Some college,Full-time
+91,P00091,39,East,Degree,Unemployed
+92,P00092,30,North,High school,Part-time
+93,P00093,19,West,Degree,Unemployed
+94,P00094,46,East,Less than high school,Unemployed
+95,P00095,58,North,Degree,Full-time
+96,P00096,22,East,Less than high school,Unemployed
+97,P00097,24,East,High school,Unemployed
+98,P00098,56,East,Some college,Unemployed
+99,P00099,64,Central,Some college,Unemployed
+100,P00100,59,West,Some college,Part-time
+101,P00101,63,Central,High school,Unemployed
+102,P00102,21,North,High school,Unemployed
+103,P00103,47,East,Less than high school,Unemployed
+104,P00104,44,East,Less than high school,Full-time
+105,P00105,45,North,High school,Unemployed
+106,P00106,50,North,Less than high school,Unemployed
+107,P00107,47,West,Some college,Part-time
+108,P00108,34,South,Degree,Unemployed
+109,P00109,18,South,Some college,Part-time
+110,P00110,52,South,Some college,Part-time
+111,P00111,22,West,Some college,Unemployed
+112,P00112,55,East,Degree,Full-time
+113,P00113,51,East,High school,Part-time
+114,P00114,20,North,Degree,Unemployed
+115,P00115,56,West,High school,Part-time
+116,P00116,53,Central,Less than high school,Unemployed
+117,P00117,57,South,High school,Unemployed
+118,P00118,52,Central,Degree,Unemployed
+119,P00119,22,South,High school,Part-time
+120,P00120,59,East,Less than high school,Unemployed
+121,P00121,54,South,Some college,Part-time
+122,P00122,56,North,High school,Unemployed
+123,P00123,64,South,Less than high school,Unemployed
+124,P00124,27,West,Less than high school,Unemployed
+125,P00125,29,South,High school,Unemployed
+126,P00126,21,West,Some college,Part-time
+127,P00127,64,North,Some college,Unemployed
+128,P00128,57,North,Less than high school,Unemployed
+129,P00129,32,East,Some college,Unemployed
+130,P00130,36,Central,High school,Part-time
+131,P00131,49,South,Some college,Full-time
+132,P00132,24,East,High school,Unemployed
+133,P00133,45,West,Some college,Unemployed
+134,P00134,20,East,Some college,Part-time
+135,P00135,60,North,High school,Unemployed
+136,P00136,44,Central,Less than high school,Unemployed
+137,P00137,30,South,Some college,Unemployed
+138,P00138,48,East,High school,Unemployed
+139,P00139,53,East,Less than high school,Unemployed
+140,P00140,53,East,Some college,Unemployed
+141,P00141,53,South,Some college,Unemployed
+142,P00142,26,East,High school,Unemployed
+143,P00143,55,East,High school,Unemployed
+144,P00144,25,Central,Degree,Unemployed
+145,P00145,30,Central,Some college,Unemployed
+146,P00146,22,South,Degree,Unemployed
+147,P00147,23,West,Some college,Part-time
+148,P00148,47,West,High school,Unemployed
+149,P00149,49,North,Less than high school,Unemployed
+150,P00150,63,East,Some college,Unemployed
+151,P00151,40,North,High school,Unemployed
+152,P00152,24,East,High school,Full-time
+153,P00153,19,East,Less than high school,Full-time
+154,P00154,36,Central,High school,Unemployed
+155,P00155,63,South,High school,Part-time
+156,P00156,35,South,High school,Part-time
+157,P00157,56,North,Some college,Unemployed
+158,P00158,19,West,Less than high school,Part-time
+159,P00159,59,South,Some college,Part-time
+160,P00160,38,West,Some college,Unemployed
+161,P00161,40,South,High school,Unemployed
+162,P00162,46,West,Less than high school,Part-time
+163,P00163,25,East,Some college,Unemployed
+164,P00164,37,South,Less than high school,Unemployed
+165,P00165,28,North,High school,Unemployed
+166,P00166,64,Central,Some college,Unemployed
+167,P00167,52,East,High school,Unemployed
+168,P00168,25,West,High school,Unemployed
+169,P00169,19,North,Some college,Unemployed
+170,P00170,37,North,Some college,Unemployed
+171,P00171,28,East,Degree,Unemployed
+172,P00172,30,Central,High school,Unemployed
+173,P00173,34,Central,High school,Unemployed
+174,P00174,22,South,Some college,Unemployed
+175,P00175,23,Central,Degree,Unemployed
+176,P00176,32,East,Some college,Unemployed
+177,P00177,21,Central,Less than high school,Unemployed
+178,P00178,53,Central,Less than high school,Unemployed
+179,P00179,58,West,High school,Unemployed
+180,P00180,33,Central,High school,Full-time
+181,P00181,20,West,Some college,Unemployed
+182,P00182,22,East,Some college,Part-time
+183,P00183,21,Central,Less than high school,Part-time
+184,P00184,34,East,High school,Unemployed
+185,P00185,57,South,High school,Part-time
+186,P00186,39,Central,High school,Part-time
+187,P00187,55,Central,Degree,Part-time
+188,P00188,38,Central,Some college,Unemployed
+189,P00189,53,West,High school,Part-time
+190,P00190,61,North,Some college,Unemployed
+191,P00191,52,West,High school,Unemployed
+192,P00192,55,West,Less than high school,Unemployed
+193,P00193,54,East,Degree,Part-time
+194,P00194,49,South,Some college,Unemployed
+195,P00195,36,Central,Some college,Unemployed
+196,P00196,21,Central,Degree,Full-time
+197,P00197,59,North,High school,Unemployed
+198,P00198,25,South,High school,Unemployed
+199,P00199,33,West,High school,Unemployed
+200,P00200,65,Central,Some college,Unemployed
+201,P00201,61,Central,Degree,Unemployed
+202,P00202,34,East,Less than high school,Part-time
+203,P00203,19,Central,Less than high school,Part-time
+204,P00204,61,Central,Some college,Unemployed
+205,P00205,26,Central,High school,Unemployed
+206,P00206,63,West,High school,Unemployed
+207,P00207,20,Central,Degree,Unemployed
+208,P00208,27,West,High school,Part-time
+209,P00209,61,West,Some college,Unemployed
+210,P00210,27,South,High school,Unemployed
+211,P00211,39,West,Degree,Unemployed
+212,P00212,47,Central,Some college,Unemployed
+213,P00213,56,North,High school,Unemployed
+214,P00214,43,South,Some college,Unemployed
+215,P00215,38,South,Some college,Full-time
+216,P00216,28,South,Less than high school,Unemployed
+217,P00217,29,South,Less than high school,Unemployed
+218,P00218,21,North,High school,Unemployed
+219,P00219,59,West,Degree,Unemployed
+220,P00220,24,North,Less than high school,Part-time
+221,P00221,54,North,Degree,Part-time
+222,P00222,48,Central,Some college,Unemployed
+223,P00223,59,West,High school,Unemployed
+224,P00224,36,North,Degree,Full-time
+225,P00225,22,South,High school,Part-time
+226,P00226,54,East,Degree,Part-time
+227,P00227,49,South,Less than high school,Unemployed
+228,P00228,23,South,Degree,Part-time
+229,P00229,19,Central,High school,Unemployed
+230,P00230,28,West,High school,Unemployed
+231,P00231,19,Central,High school,Part-time
+232,P00232,39,East,Less than high school,Part-time
+233,P00233,32,West,High school,Unemployed
+234,P00234,40,East,Less than high school,Unemployed
+235,P00235,52,South,Some college,Part-time
+236,P00236,51,East,Some college,Unemployed
+237,P00237,51,North,High school,Unemployed
+238,P00238,64,Central,Some college,Unemployed
+239,P00239,51,Central,Degree,Unemployed
+240,P00240,60,West,Some college,Unemployed
+241,P00241,52,South,Some college,Unemployed
+242,P00242,36,North,Degree,Full-time
+243,P00243,58,North,Less than high school,Part-time
+244,P00244,64,Central,High school,Unemployed
+245,P00245,39,North,High school,Full-time
+246,P00246,58,East,High school,Part-time
+247,P00247,18,Central,High school,Unemployed
+248,P00248,57,West,Some college,Unemployed
+249,P00249,56,West,Less than high school,Unemployed
+250,P00250,27,East,Less than high school,Unemployed
+251,P00251,27,West,Less than high school,Unemployed
+252,P00252,21,West,Some college,Unemployed
+253,P00253,62,West,High school,Unemployed
+254,P00254,42,Central,Some college,Unemployed
+255,P00255,41,Central,High school,Unemployed
+256,P00256,56,South,High school,Unemployed
+257,P00257,44,West,Less than high school,Unemployed
+258,P00258,51,West,Some college,Unemployed
+259,P00259,22,Central,Some college,Part-time
+260,P00260,30,East,Less than high school,Part-time
+261,P00261,57,Central,Some college,Unemployed
+262,P00262,63,West,Some college,Unemployed
+263,P00263,45,West,Degree,Unemployed
+264,P00264,53,South,High school,Unemployed
+265,P00265,59,Central,High school,Unemployed
+266,P00266,25,East,High school,Unemployed
+267,P00267,48,South,Some college,Unemployed
+268,P00268,40,Central,High school,Unemployed
+269,P00269,25,North,High school,Unemployed
+270,P00270,50,East,High school,Part-time
+271,P00271,56,North,Degree,Unemployed
+272,P00272,30,Central,Some college,Unemployed
+273,P00273,62,South,Some college,Unemployed
+274,P00274,26,North,Some college,Full-time
+275,P00275,54,East,High school,Unemployed
+276,P00276,53,West,High school,Unemployed
+277,P00277,26,North,Degree,Unemployed
+278,P00278,48,South,Some college,Part-time
+279,P00279,30,East,Degree,Unemployed
+280,P00280,44,West,Degree,Unemployed
+281,P00281,50,East,High school,Unemployed
+282,P00282,52,North,High school,Part-time
+283,P00283,36,Central,Less than high school,Unemployed
+284,P00284,35,East,Degree,Unemployed
+285,P00285,40,West,Less than high school,Full-time
+286,P00286,41,East,High school,Unemployed
+287,P00287,19,Central,Some college,Part-time
+288,P00288,26,East,Some college,Unemployed
+289,P00289,37,North,Degree,Full-time
+290,P00290,61,Central,High school,Unemployed
+291,P00291,25,West,Degree,Unemployed
+292,P00292,37,East,Degree,Full-time
+293,P00293,31,North,Degree,Unemployed
+294,P00294,28,Central,High school,Unemployed
+295,P00295,33,North,Degree,Unemployed
+296,P00296,38,West,High school,Unemployed
+297,P00297,48,North,High school,Full-time
+298,P00298,42,Central,Degree,Unemployed
+299,P00299,60,North,Less than high school,Full-time
+300,P00300,22,East,Degree,Unemployed
+301,P00301,24,West,Degree,Unemployed
+302,P00302,27,North,Degree,Unemployed
+303,P00303,29,Central,Some college,Unemployed
+304,P00304,58,North,Some college,Unemployed
+305,P00305,35,Central,Degree,Unemployed
+306,P00306,54,South,High school,Unemployed
+307,P00307,40,West,Some college,Unemployed
+308,P00308,51,South,High school,Unemployed
+309,P00309,64,South,Degree,Full-time
+310,P00310,56,East,Some college,Part-time
+311,P00311,45,South,Some college,Unemployed
+312,P00312,43,North,Degree,Unemployed
+313,P00313,49,North,Degree,Unemployed
+314,P00314,65,Central,Some college,Full-time
+315,P00315,34,North,Some college,Unemployed
+316,P00316,37,South,High school,Unemployed
+317,P00317,59,West,Some college,Unemployed
+318,P00318,49,North,Less than high school,Full-time
+319,P00319,36,South,Some college,Unemployed
+320,P00320,59,South,Less than high school,Unemployed
+321,P00321,49,South,Some college,Unemployed
+322,P00322,57,North,Less than high school,Unemployed
+323,P00323,20,West,High school,Unemployed
+324,P00324,51,West,High school,Unemployed
+325,P00325,19,West,Some college,Full-time
+326,P00326,62,East,High school,Unemployed
+327,P00327,39,North,High school,Part-time
+328,P00328,63,East,High school,Unemployed
+329,P00329,53,South,Some college,Unemployed
+330,P00330,35,Central,High school,Part-time
+331,P00331,43,West,High school,Part-time
+332,P00332,61,East,Some college,Unemployed
+333,P00333,32,North,Some college,Part-time
+334,P00334,62,Central,Degree,Unemployed
+335,P00335,61,North,High school,Unemployed
+336,P00336,31,North,Less than high school,Unemployed
+337,P00337,41,South,Degree,Part-time
+338,P00338,24,South,Less than high school,Unemployed
+339,P00339,60,Central,Degree,Unemployed
+340,P00340,22,South,Degree,Unemployed
+341,P00341,52,South,Some college,Unemployed
+342,P00342,65,Central,High school,Unemployed
+343,P00343,42,North,Degree,Unemployed
+344,P00344,29,North,High school,Unemployed
+345,P00345,35,West,Some college,Full-time
+346,P00346,21,West,High school,Unemployed
+347,P00347,18,West,Less than high school,Unemployed
+348,P00348,48,East,Degree,Part-time
+349,P00349,58,North,Some college,Full-time
+350,P00350,42,East,Some college,Unemployed
+351,P00351,40,North,Less than high school,Unemployed
+352,P00352,50,East,Less than high school,Unemployed
+353,P00353,20,West,Some college,Unemployed
+354,P00354,26,East,High school,Unemployed
+355,P00355,30,Central,High school,Unemployed
+356,P00356,31,South,High school,Unemployed
+357,P00357,45,North,Degree,Unemployed
+358,P00358,27,West,Less than high school,Full-time
+359,P00359,58,West,Less than high school,Unemployed
+360,P00360,24,East,Some college,Unemployed
+361,P00361,42,Central,High school,Part-time
+362,P00362,29,East,Less than high school,Unemployed
+363,P00363,44,Central,High school,Unemployed
+364,P00364,37,South,High school,Unemployed
+365,P00365,53,East,Degree,Unemployed
+366,P00366,50,South,High school,Unemployed
+367,P00367,45,East,Less than high school,Unemployed
+368,P00368,45,North,Some college,Part-time
+369,P00369,47,East,Degree,Unemployed
+370,P00370,24,West,Some college,Unemployed
+371,P00371,21,East,Less than high school,Unemployed
+372,P00372,35,East,Some college,Unemployed
+373,P00373,29,East,Less than high school,Unemployed
+374,P00374,65,South,Less than high school,Unemployed
+375,P00375,61,North,High school,Part-time
+376,P00376,62,South,High school,Unemployed
+377,P00377,18,South,Some college,Unemployed
+378,P00378,64,North,High school,Unemployed
+379,P00379,50,West,High school,Part-time
+380,P00380,28,Central,High school,Full-time
+381,P00381,55,South,Some college,Unemployed
+382,P00382,29,Central,Less than high school,Unemployed
+383,P00383,49,North,Some college,Unemployed
+384,P00384,58,South,Less than high school,Unemployed
+385,P00385,42,East,Degree,Part-time
+386,P00386,29,East,High school,Unemployed
+387,P00387,50,North,Degree,Part-time
+388,P00388,63,East,Some college,Part-time
+389,P00389,46,South,Some college,Part-time
+390,P00390,26,Central,Degree,Part-time
+391,P00391,64,Central,High school,Part-time
+392,P00392,18,South,Less than high school,Unemployed
+393,P00393,60,South,High school,Part-time
+394,P00394,56,East,Some college,Unemployed
+395,P00395,22,North,Degree,Unemployed
+396,P00396,41,North,High school,Unemployed
+397,P00397,63,Central,High school,Unemployed
+398,P00398,54,East,Some college,Unemployed
+399,P00399,61,South,High school,Unemployed
+400,P00400,48,North,High school,Unemployed
+401,P00401,52,East,Less than high school,Unemployed
+402,P00402,47,West,Some college,Unemployed
+403,P00403,46,South,Some college,Unemployed
+404,P00404,50,East,Some college,Full-time
+405,P00405,40,Central,Some college,Unemployed
+406,P00406,34,North,High school,Unemployed
+407,P00407,38,West,Some college,Unemployed
+408,P00408,59,North,Some college,Unemployed
+409,P00409,60,East,High school,Unemployed
+410,P00410,21,South,Some college,Unemployed
+411,P00411,65,East,Degree,Unemployed
+412,P00412,65,South,High school,Unemployed
+413,P00413,48,Central,High school,Unemployed
+414,P00414,36,East,Some college,Part-time
+415,P00415,41,Central,High school,Unemployed
+416,P00416,29,South,Some college,Unemployed
+417,P00417,34,South,Less than high school,Unemployed
+418,P00418,55,North,High school,Part-time
+419,P00419,54,East,Degree,Unemployed
+420,P00420,18,West,Some college,Part-time
+421,P00421,38,Central,Some college,Part-time
+422,P00422,39,East,Degree,Unemployed
+423,P00423,57,West,Some college,Unemployed
+424,P00424,53,South,High school,Unemployed
+425,P00425,32,South,Less than high school,Unemployed
+426,P00426,65,East,High school,Unemployed
+427,P00427,18,West,Some college,Unemployed
+428,P00428,30,South,Some college,Unemployed
+429,P00429,57,West,Less than high school,Unemployed
+430,P00430,18,West,Less than high school,Unemployed
+431,P00431,47,East,High school,Unemployed
+432,P00432,56,Central,High school,Part-time
+433,P00433,29,East,High school,Unemployed
+434,P00434,49,East,High school,Unemployed
+435,P00435,25,North,Degree,Part-time
+436,P00436,60,East,Degree,Part-time
+437,P00437,31,Central,Some college,Unemployed
+438,P00438,54,North,Some college,Unemployed
+439,P00439,32,West,Some college,Unemployed
+440,P00440,49,South,Some college,Part-time
+441,P00441,26,West,High school,Full-time
+442,P00442,21,East,Some college,Part-time
+443,P00443,45,West,High school,Unemployed
+444,P00444,59,North,Some college,Unemployed
+445,P00445,41,West,High school,Unemployed
+446,P00446,61,Central,High school,Full-time
+447,P00447,42,South,High school,Part-time
+448,P00448,49,West,Less than high school,Unemployed
+449,P00449,22,West,Some college,Part-time
+450,P00450,51,East,Less than high school,Part-time
+451,P00451,28,South,Some college,Unemployed
+452,P00452,20,North,Less than high school,Part-time
+453,P00453,25,North,Some college,Unemployed
+454,P00454,61,West,Degree,Full-time
+455,P00455,29,East,High school,Unemployed
+456,P00456,25,South,High school,Unemployed
+457,P00457,39,East,High school,Part-time
+458,P00458,60,East,High school,Unemployed
+459,P00459,40,West,High school,Unemployed
+460,P00460,40,South,Some college,Unemployed
+461,P00461,56,West,High school,Part-time
+462,P00462,47,North,Less than high school,Unemployed
+463,P00463,39,East,Some college,Part-time
+464,P00464,21,West,Some college,Unemployed
+465,P00465,30,West,Degree,Part-time
+466,P00466,39,West,Degree,Unemployed
+467,P00467,63,West,High school,Part-time
+468,P00468,53,Central,Some college,Unemployed
+469,P00469,38,South,Some college,Full-time
+470,P00470,48,East,High school,Unemployed
+471,P00471,27,Central,High school,Unemployed
+472,P00472,42,West,High school,Unemployed
+473,P00473,29,North,Less than high school,Part-time
+474,P00474,65,North,Some college,Unemployed
+475,P00475,62,South,Some college,Unemployed
+476,P00476,32,North,High school,Unemployed
+477,P00477,24,South,Less than high school,Full-time
+478,P00478,53,West,Some college,Full-time
+479,P00479,29,North,High school,Unemployed
+480,P00480,24,North,High school,Unemployed
+481,P00481,32,North,Some college,Unemployed
+482,P00482,29,North,Less than high school,Unemployed
+483,P00483,24,West,High school,Part-time
+484,P00484,58,West,Degree,Part-time
+485,P00485,27,North,Less than high school,Unemployed
+486,P00486,25,East,High school,Part-time
+487,P00487,34,South,High school,Part-time
+488,P00488,65,West,Some college,Full-time
+489,P00489,26,South,Some college,Unemployed
+490,P00490,24,South,High school,Part-time
+491,P00491,33,East,High school,Part-time
+492,P00492,23,Central,Some college,Unemployed
+493,P00493,25,South,Less than high school,Full-time
+494,P00494,22,East,Less than high school,Unemployed
+495,P00495,39,North,Some college,Unemployed
+496,P00496,38,West,High school,Unemployed
+497,P00497,45,North,Less than high school,Unemployed
+498,P00498,54,North,Some college,Unemployed
+499,P00499,19,South,High school,Unemployed
+500,P00500,26,South,High school,Unemployed
+501,P00501,28,Central,Some college,Part-time
+502,P00502,62,North,High school,Unemployed
+503,P00503,20,Central,Less than high school,Unemployed
+504,P00504,47,North,High school,Unemployed
+505,P00505,46,South,Some college,Unemployed
+506,P00506,49,Central,High school,Unemployed
+507,P00507,22,Central,Degree,Full-time
+508,P00508,52,North,Some college,Unemployed
+509,P00509,49,South,Less than high school,Unemployed
+510,P00510,57,South,Less than high school,Part-time
+511,P00511,22,Central,Less than high school,Unemployed
+512,P00512,40,East,Degree,Unemployed
+513,P00513,26,Central,High school,Unemployed
+514,P00514,47,Central,Some college,Unemployed
+515,P00515,38,Central,Less than high school,Unemployed
+516,P00516,63,West,High school,Unemployed
+517,P00517,27,North,Some college,Unemployed
+518,P00518,30,North,Less than high school,Part-time
+519,P00519,38,East,High school,Unemployed
+520,P00520,24,Central,High school,Unemployed
+521,P00521,24,East,High school,Unemployed
+522,P00522,38,North,Some college,Part-time
+523,P00523,36,Central,Degree,Unemployed
+524,P00524,18,East,Less than high school,Unemployed
+525,P00525,28,West,High school,Unemployed
+526,P00526,46,Central,High school,Unemployed
+527,P00527,31,West,High school,Full-time
+528,P00528,55,North,High school,Unemployed
+529,P00529,53,North,Degree,Unemployed
+530,P00530,37,West,High school,Unemployed
+531,P00531,24,Central,Some college,Unemployed
+532,P00532,32,Central,Less than high school,Part-time
+533,P00533,47,North,High school,Part-time
+534,P00534,35,Central,Degree,Unemployed
+535,P00535,18,East,Less than high school,Unemployed
+536,P00536,33,East,High school,Full-time
+537,P00537,40,South,Less than high school,Part-time
+538,P00538,24,East,Some college,Unemployed
+539,P00539,42,Central,Degree,Unemployed
+540,P00540,51,North,Degree,Full-time
+541,P00541,37,North,Some college,Unemployed
+542,P00542,52,East,Some college,Unemployed
+543,P00543,21,West,Some college,Unemployed
+544,P00544,43,East,Degree,Unemployed
+545,P00545,22,North,Some college,Unemployed
+546,P00546,28,Central,Some college,Unemployed
+547,P00547,34,West,Less than high school,Unemployed
+548,P00548,51,North,High school,Unemployed
+549,P00549,33,East,High school,Part-time
+550,P00550,19,West,High school,Full-time
+551,P00551,30,East,Less than high school,Unemployed
+552,P00552,32,East,High school,Unemployed
+553,P00553,20,East,High school,Unemployed
+554,P00554,21,East,Degree,Part-time
+555,P00555,24,West,Some college,Unemployed
+556,P00556,21,South,Less than high school,Part-time
+557,P00557,48,South,High school,Full-time
+558,P00558,64,North,High school,Unemployed
+559,P00559,47,North,High school,Unemployed
+560,P00560,51,East,Less than high school,Unemployed
+561,P00561,64,North,Less than high school,Unemployed
+562,P00562,62,South,Less than high school,Unemployed
+563,P00563,20,North,Some college,Unemployed
+564,P00564,41,North,Some college,Full-time
+565,P00565,63,East,Less than high school,Part-time
+566,P00566,63,Central,Degree,Unemployed
+567,P00567,54,South,High school,Part-time
+568,P00568,42,South,Degree,Part-time
+569,P00569,33,West,Less than high school,Unemployed
+570,P00570,30,East,Degree,Full-time
+571,P00571,41,North,Less than high school,Part-time
+572,P00572,21,East,High school,Full-time
+573,P00573,20,North,Some college,Unemployed
+574,P00574,22,North,Degree,Part-time
+575,P00575,52,South,High school,Unemployed
+576,P00576,58,East,High school,Part-time
+577,P00577,39,North,High school,Part-time
+578,P00578,22,West,Degree,Unemployed
+579,P00579,35,Central,Some college,Part-time
+580,P00580,35,Central,Degree,Unemployed
+581,P00581,46,East,Less than high school,Part-time
+582,P00582,56,Central,High school,Unemployed
+583,P00583,32,Central,High school,Part-time
+584,P00584,58,East,Less than high school,Full-time
+585,P00585,54,Central,High school,Part-time
+586,P00586,61,North,Degree,Unemployed
+587,P00587,18,North,Less than high school,Unemployed
+588,P00588,48,South,High school,Unemployed
+589,P00589,57,South,Some college,Part-time
+590,P00590,65,North,Degree,Unemployed
+591,P00591,40,West,High school,Unemployed
+592,P00592,36,East,High school,Unemployed
+593,P00593,23,South,Some college,Part-time
+594,P00594,26,West,High school,Part-time
+595,P00595,32,North,High school,Part-time
+596,P00596,25,East,High school,Unemployed
+597,P00597,39,North,High school,Unemployed
+598,P00598,37,South,High school,Part-time
+599,P00599,22,East,High school,Unemployed
+600,P00600,40,East,High school,Part-time
+601,P00601,59,Central,Degree,Part-time
+602,P00602,24,East,Degree,Part-time
+603,P00603,20,West,Some college,Part-time
+604,P00604,23,North,Degree,Full-time
+605,P00605,49,West,Some college,Unemployed
+606,P00606,50,South,Some college,Part-time
+607,P00607,59,West,Some college,Unemployed
+608,P00608,41,South,High school,Unemployed
+609,P00609,21,West,Degree,Unemployed
+610,P00610,31,West,Some college,Unemployed
+611,P00611,59,South,High school,Unemployed
+612,P00612,37,North,High school,Full-time
+613,P00613,57,West,Some college,Part-time
+614,P00614,64,East,High school,Unemployed
+615,P00615,25,Central,High school,Part-time
+616,P00616,41,North,High school,Unemployed
+617,P00617,55,West,Some college,Part-time
+618,P00618,51,West,Some college,Unemployed
+619,P00619,19,North,High school,Unemployed
+620,P00620,37,North,High school,Unemployed
+621,P00621,40,West,Some college,Unemployed
+622,P00622,57,North,Degree,Unemployed
+623,P00623,58,North,High school,Unemployed
+624,P00624,58,West,Some college,Unemployed
+625,P00625,51,Central,High school,Unemployed
+626,P00626,47,East,High school,Part-time
+627,P00627,25,East,Some college,Part-time
+628,P00628,49,South,Some college,Unemployed
+629,P00629,18,North,High school,Unemployed
+630,P00630,29,South,Some college,Unemployed
+631,P00631,35,West,Degree,Part-time
+632,P00632,21,East,Less than high school,Unemployed
+633,P00633,58,East,Less than high school,Unemployed
+634,P00634,22,North,High school,Full-time
+635,P00635,65,Central,Less than high school,Part-time
+636,P00636,31,South,Degree,Part-time
+637,P00637,52,South,Some college,Unemployed
+638,P00638,55,South,High school,Unemployed
+639,P00639,47,North,High school,Unemployed
+640,P00640,25,South,Degree,Full-time
+641,P00641,19,Central,Degree,Part-time
+642,P00642,37,West,Less than high school,Unemployed
+643,P00643,22,West,Less than high school,Unemployed
+644,P00644,64,South,High school,Part-time
+645,P00645,36,South,High school,Unemployed
+646,P00646,23,South,Some college,Unemployed
+647,P00647,44,West,High school,Part-time
+648,P00648,28,Central,High school,Full-time
+649,P00649,41,East,Less than high school,Part-time
+650,P00650,64,East,Some college,Part-time
+651,P00651,65,South,Some college,Part-time
+652,P00652,24,North,Some college,Unemployed
+653,P00653,35,West,Some college,Unemployed
+654,P00654,27,Central,Some college,Unemployed
+655,P00655,52,North,High school,Unemployed
+656,P00656,32,North,Less than high school,Part-time
+657,P00657,20,South,Degree,Unemployed
+658,P00658,34,Central,High school,Part-time
+659,P00659,63,South,Less than high school,Unemployed
+660,P00660,23,North,High school,Unemployed
+661,P00661,24,North,High school,Unemployed
+662,P00662,28,Central,Some college,Unemployed
+663,P00663,47,South,High school,Unemployed
+664,P00664,36,South,Degree,Unemployed
+665,P00665,58,North,Less than high school,Full-time
+666,P00666,28,East,High school,Unemployed
+667,P00667,37,Central,High school,Part-time
+668,P00668,22,Central,Less than high school,Unemployed
+669,P00669,48,South,Degree,Unemployed
+670,P00670,21,South,Degree,Part-time
+671,P00671,22,East,High school,Unemployed
+672,P00672,33,East,Degree,Unemployed
+673,P00673,37,North,Less than high school,Part-time
+674,P00674,54,North,High school,Unemployed
+675,P00675,50,West,High school,Unemployed
+676,P00676,37,Central,Some college,Unemployed
+677,P00677,58,Central,High school,Full-time
+678,P00678,44,Central,Some college,Unemployed
+679,P00679,62,South,High school,Part-time
+680,P00680,48,West,Some college,Unemployed
+681,P00681,63,North,High school,Part-time
+682,P00682,44,Central,High school,Part-time
+683,P00683,29,West,Degree,Unemployed
+684,P00684,41,East,High school,Unemployed
+685,P00685,49,East,High school,Unemployed
+686,P00686,52,South,High school,Full-time
+687,P00687,20,Central,High school,Unemployed
+688,P00688,40,Central,Less than high school,Unemployed
+689,P00689,54,North,Degree,Unemployed
+690,P00690,41,Central,High school,Part-time
+691,P00691,56,East,High school,Unemployed
+692,P00692,27,South,High school,Part-time
+693,P00693,30,West,Less than high school,Unemployed
+694,P00694,52,East,High school,Full-time
+695,P00695,35,Central,Less than high school,Part-time
+696,P00696,28,Central,High school,Full-time
+697,P00697,21,East,Less than high school,Unemployed
+698,P00698,58,Central,High school,Unemployed
+699,P00699,55,East,High school,Unemployed
+700,P00700,53,North,Some college,Unemployed
+701,P00701,54,Central,Some college,Part-time
+702,P00702,44,South,Less than high school,Part-time
+703,P00703,48,East,High school,Unemployed
+704,P00704,48,West,High school,Unemployed
+705,P00705,46,Central,Some college,Unemployed
+706,P00706,55,South,High school,Unemployed
+707,P00707,37,East,Less than high school,Unemployed
+708,P00708,47,Central,High school,Part-time
+709,P00709,38,South,Some college,Unemployed
+710,P00710,18,East,Degree,Part-time
+711,P00711,33,North,Some college,Full-time
+712,P00712,38,West,Some college,Unemployed
+713,P00713,41,South,High school,Unemployed
+714,P00714,65,South,Less than high school,Unemployed
+715,P00715,30,Central,Some college,Unemployed
+716,P00716,21,West,High school,Unemployed
+717,P00717,62,South,High school,Full-time
+718,P00718,63,West,Some college,Unemployed
+719,P00719,28,Central,High school,Part-time
+720,P00720,59,West,High school,Unemployed
+721,P00721,50,East,Some college,Part-time
+722,P00722,33,West,High school,Unemployed
+723,P00723,23,North,Less than high school,Full-time
+724,P00724,42,South,High school,Unemployed
+725,P00725,37,Central,Some college,Part-time
+726,P00726,40,South,High school,Unemployed
+727,P00727,56,South,High school,Unemployed
+728,P00728,28,North,High school,Part-time
+729,P00729,35,East,Less than high school,Part-time
+730,P00730,54,North,Some college,Part-time
+731,P00731,25,Central,High school,Part-time
+732,P00732,56,Central,High school,Part-time
+733,P00733,18,North,High school,Unemployed
+734,P00734,38,East,Some college,Unemployed
+735,P00735,46,East,High school,Unemployed
+736,P00736,23,West,Some college,Unemployed
+737,P00737,37,East,High school,Part-time
+738,P00738,53,West,High school,Unemployed
+739,P00739,65,South,High school,Full-time
+740,P00740,59,East,High school,Part-time
+741,P00741,39,Central,High school,Unemployed
+742,P00742,37,West,Some college,Unemployed
+743,P00743,21,East,Some college,Part-time
+744,P00744,41,South,Degree,Part-time
+745,P00745,58,West,Degree,Unemployed
+746,P00746,56,North,Some college,Part-time
+747,P00747,64,East,Less than high school,Unemployed
+748,P00748,51,Central,Degree,Unemployed
+749,P00749,55,North,High school,Part-time
+750,P00750,58,West,High school,Unemployed
+751,P00751,62,Central,Less than high school,Part-time
+752,P00752,47,South,High school,Part-time
+753,P00753,24,South,Some college,Part-time
+754,P00754,49,Central,High school,Part-time
+755,P00755,39,Central,Some college,Part-time
+756,P00756,42,South,Less than high school,Unemployed
+757,P00757,52,North,Less than high school,Unemployed
+758,P00758,54,East,Some college,Full-time
+759,P00759,56,West,Less than high school,Unemployed
+760,P00760,21,West,Some college,Full-time
+761,P00761,29,West,Less than high school,Unemployed
+762,P00762,24,Central,High school,Unemployed
+763,P00763,41,North,Degree,Full-time
+764,P00764,28,West,High school,Unemployed
+765,P00765,23,North,High school,Unemployed
+766,P00766,57,Central,Some college,Unemployed
+767,P00767,56,Central,Some college,Unemployed
+768,P00768,41,West,High school,Unemployed
+769,P00769,40,East,Less than high school,Full-time
+770,P00770,59,South,Less than high school,Part-time
+771,P00771,41,East,Some college,Part-time
+772,P00772,36,Central,Degree,Full-time
+773,P00773,38,Central,High school,Unemployed
+774,P00774,26,East,High school,Unemployed
+775,P00775,33,South,Some college,Part-time
+776,P00776,59,South,High school,Unemployed
+777,P00777,29,South,Some college,Part-time
+778,P00778,19,West,Some college,Unemployed
+779,P00779,35,South,High school,Unemployed
+780,P00780,26,West,Less than high school,Unemployed
+781,P00781,60,South,Less than high school,Unemployed
+782,P00782,52,East,High school,Unemployed
+783,P00783,27,South,Some college,Unemployed
+784,P00784,50,East,High school,Unemployed
+785,P00785,59,East,Less than high school,Unemployed
+786,P00786,31,West,High school,Part-time
+787,P00787,25,North,High school,Full-time
+788,P00788,40,Central,Degree,Unemployed
+789,P00789,32,East,High school,Unemployed
+790,P00790,43,South,High school,Unemployed
+791,P00791,49,East,High school,Unemployed
+792,P00792,25,West,High school,Unemployed
+793,P00793,43,East,Some college,Unemployed
+794,P00794,29,West,Degree,Part-time
+795,P00795,34,Central,High school,Unemployed
+796,P00796,33,West,Degree,Part-time
+797,P00797,46,South,Some college,Unemployed
+798,P00798,49,South,Some college,Unemployed
+799,P00799,57,West,High school,Unemployed
+800,P00800,33,North,High school,Unemployed
+801,P00801,18,Central,Some college,Part-time
+802,P00802,27,North,Some college,Unemployed
+803,P00803,27,South,High school,Unemployed
+804,P00804,60,South,Less than high school,Full-time
+805,P00805,53,East,High school,Part-time
+806,P00806,30,Central,High school,Unemployed
+807,P00807,33,West,High school,Part-time
+808,P00808,29,East,Some college,Unemployed
+809,P00809,48,Central,Some college,Unemployed
+810,P00810,21,East,Less than high school,Unemployed
+811,P00811,53,East,High school,Unemployed
+812,P00812,35,West,High school,Unemployed
+813,P00813,45,East,High school,Part-time
+814,P00814,56,Central,Less than high school,Part-time
+815,P00815,32,Central,High school,Unemployed
+816,P00816,63,North,High school,Unemployed
+817,P00817,64,South,Less than high school,Unemployed
+818,P00818,19,South,Less than high school,Unemployed
+819,P00819,50,East,Some college,Unemployed
+820,P00820,35,East,Less than high school,Full-time
+821,P00821,34,West,Less than high school,Unemployed
+822,P00822,32,East,High school,Unemployed
+823,P00823,44,South,Some college,Unemployed
+824,P00824,58,North,Degree,Full-time
+825,P00825,52,Central,High school,Unemployed
+826,P00826,59,West,Degree,Unemployed
+827,P00827,54,East,Some college,Unemployed
+828,P00828,31,North,Some college,Unemployed
+829,P00829,20,North,Some college,Part-time
+830,P00830,61,North,High school,Unemployed
+831,P00831,38,Central,Less than high school,Unemployed
+832,P00832,20,Central,Some college,Unemployed
+833,P00833,60,East,High school,Part-time
+834,P00834,65,North,High school,Unemployed
+835,P00835,35,West,Less than high school,Unemployed
+836,P00836,50,North,High school,Unemployed
+837,P00837,21,West,High school,Part-time
+838,P00838,43,South,Degree,Unemployed
+839,P00839,38,South,Some college,Part-time
+840,P00840,39,East,High school,Unemployed
+841,P00841,43,East,High school,Full-time
+842,P00842,54,North,Degree,Unemployed
+843,P00843,61,South,High school,Unemployed
+844,P00844,44,North,Less than high school,Part-time
+845,P00845,24,East,High school,Part-time
+846,P00846,35,Central,Less than high school,Part-time
+847,P00847,31,North,High school,Unemployed
+848,P00848,30,East,Some college,Unemployed
+849,P00849,53,West,High school,Unemployed
+850,P00850,33,South,Degree,Unemployed
+851,P00851,62,South,Some college,Unemployed
+852,P00852,61,East,Some college,Full-time
+853,P00853,33,East,High school,Part-time
+854,P00854,47,North,Degree,Unemployed
+855,P00855,60,East,Less than high school,Unemployed
+856,P00856,36,Central,Some college,Part-time
+857,P00857,53,East,Less than high school,Unemployed
+858,P00858,20,East,Some college,Part-time
+859,P00859,57,North,Less than high school,Unemployed
+860,P00860,19,North,Some college,Unemployed
+861,P00861,19,North,High school,Full-time
+862,P00862,23,East,Some college,Unemployed
+863,P00863,56,South,Degree,Full-time
+864,P00864,62,East,High school,Unemployed
+865,P00865,58,Central,Some college,Unemployed
+866,P00866,20,Central,High school,Unemployed
+867,P00867,34,South,High school,Unemployed
+868,P00868,40,South,High school,Unemployed
+869,P00869,30,Central,Some college,Unemployed
+870,P00870,64,East,High school,Unemployed
+871,P00871,58,North,Some college,Unemployed
+872,P00872,44,Central,High school,Part-time
+873,P00873,33,West,Degree,Unemployed
+874,P00874,24,North,Degree,Unemployed
+875,P00875,61,South,Some college,Unemployed
+876,P00876,38,East,High school,Part-time
+877,P00877,63,East,High school,Full-time
+878,P00878,58,South,Less than high school,Unemployed
+879,P00879,55,East,Some college,Part-time
+880,P00880,63,East,High school,Part-time
+881,P00881,22,South,Some college,Part-time
+882,P00882,38,West,Degree,Unemployed
+883,P00883,59,East,Degree,Unemployed
+884,P00884,37,East,Less than high school,Unemployed
+885,P00885,64,Central,High school,Unemployed
+886,P00886,54,West,High school,Unemployed
+887,P00887,62,South,Some college,Unemployed
+888,P00888,37,Central,Some college,Unemployed
+889,P00889,20,North,Less than high school,Unemployed
+890,P00890,31,West,Less than high school,Part-time
+891,P00891,61,South,Less than high school,Part-time
+892,P00892,26,East,Less than high school,Unemployed
+893,P00893,43,Central,Degree,Full-time
+894,P00894,23,East,High school,Full-time
+895,P00895,45,Central,Less than high school,Unemployed
+896,P00896,41,East,Degree,Part-time
+897,P00897,65,Central,Some college,Part-time
+898,P00898,48,South,High school,Full-time
+899,P00899,32,East,Degree,Unemployed
+900,P00900,37,North,Less than high school,Unemployed
+901,P00901,42,West,Less than high school,Unemployed
+902,P00902,38,West,High school,Part-time
+903,P00903,54,North,Less than high school,Unemployed
+904,P00904,59,Central,High school,Part-time
+905,P00905,42,North,High school,Unemployed
+906,P00906,63,South,High school,Unemployed
+907,P00907,44,South,Some college,Full-time
+908,P00908,46,East,Some college,Unemployed
+909,P00909,57,South,High school,Unemployed
+910,P00910,44,South,Some college,Full-time
+911,P00911,55,East,High school,Unemployed
+912,P00912,45,East,High school,Unemployed
+913,P00913,25,South,High school,Unemployed
+914,P00914,39,North,Degree,Part-time
+915,P00915,27,North,Less than high school,Unemployed
+916,P00916,36,North,Some college,Unemployed
+917,P00917,54,Central,High school,Unemployed
+918,P00918,24,East,High school,Unemployed
+919,P00919,34,Central,Some college,Unemployed
+920,P00920,51,North,Some college,Unemployed
+921,P00921,21,East,High school,Unemployed
+922,P00922,41,South,High school,Unemployed
+923,P00923,57,Central,Less than high school,Unemployed
+924,P00924,39,North,Some college,Unemployed
+925,P00925,56,South,Degree,Part-time
+926,P00926,64,North,Some college,Part-time
+927,P00927,30,East,Degree,Part-time
+928,P00928,60,Central,High school,Part-time
+929,P00929,62,West,High school,Unemployed
+930,P00930,50,North,High school,Full-time
+931,P00931,36,Central,Less than high school,Unemployed
+932,P00932,52,South,High school,Part-time
+933,P00933,64,Central,Some college,Full-time
+934,P00934,58,West,Degree,Unemployed
+935,P00935,37,North,Degree,Unemployed
+936,P00936,35,North,Some college,Part-time
+937,P00937,43,West,Degree,Unemployed
+938,P00938,32,South,Some college,Unemployed
+939,P00939,35,South,High school,Part-time
+940,P00940,41,Central,Less than high school,Unemployed
+941,P00941,33,North,High school,Part-time
+942,P00942,34,South,Degree,Part-time
+943,P00943,56,South,Some college,Unemployed
+944,P00944,32,West,Degree,Part-time
+945,P00945,53,East,Less than high school,Unemployed
+946,P00946,22,South,High school,Unemployed
+947,P00947,60,North,High school,Unemployed
+948,P00948,41,Central,Less than high school,Unemployed
+949,P00949,64,Central,Degree,Unemployed
+950,P00950,40,North,Some college,Unemployed
+951,P00951,31,West,Degree,Part-time
+952,P00952,49,South,High school,Unemployed
+953,P00953,30,South,High school,Unemployed
+954,P00954,40,South,Some college,Unemployed
+955,P00955,45,North,Less than high school,Unemployed
+956,P00956,45,East,Less than high school,Unemployed
+957,P00957,54,West,Some college,Unemployed
+958,P00958,25,South,High school,Unemployed
+959,P00959,46,East,Degree,Unemployed
+960,P00960,57,West,High school,Unemployed
+961,P00961,62,North,High school,Part-time
+962,P00962,50,North,Some college,Full-time
+963,P00963,34,North,Some college,Part-time
+964,P00964,47,South,Some college,Unemployed
+965,P00965,20,West,Some college,Unemployed
+966,P00966,53,West,Some college,Full-time
+967,P00967,50,North,Less than high school,Unemployed
+968,P00968,48,South,Some college,Unemployed
+969,P00969,24,Central,Some college,Part-time
+970,P00970,56,West,Some college,Unemployed
+971,P00971,32,Central,High school,Unemployed
+972,P00972,29,Central,Degree,Full-time
+973,P00973,56,West,High school,Unemployed
+974,P00974,49,South,High school,Unemployed
+975,P00975,42,South,High school,Unemployed
+976,P00976,61,Central,Degree,Full-time
+977,P00977,33,South,High school,Unemployed
+978,P00978,39,West,High school,Unemployed
+979,P00979,49,West,High school,Part-time
+980,P00980,35,South,Some college,Unemployed
+981,P00981,58,Central,High school,Unemployed
+982,P00982,40,North,Some college,Part-time
+983,P00983,29,West,High school,Unemployed
+984,P00984,60,North,High school,Part-time
+985,P00985,50,South,Less than high school,Unemployed
+986,P00986,24,East,High school,Full-time
+987,P00987,55,West,Some college,Unemployed
+988,P00988,53,South,High school,Part-time
+989,P00989,24,West,Some college,Full-time
+990,P00990,32,East,High school,Unemployed
+991,P00991,63,East,Some college,Full-time
+992,P00992,63,East,Some college,Part-time
+993,P00993,21,North,Some college,Unemployed
+994,P00994,25,South,Less than high school,Part-time
+995,P00995,53,East,High school,Unemployed
+996,P00996,59,South,Less than high school,Full-time
+997,P00997,23,West,High school,Unemployed
+998,P00998,58,North,Less than high school,Unemployed
+999,P00999,39,Central,High school,Unemployed
+1000,P01000,43,Central,High school,Unemployed
+1001,P01001,56,East,Less than high school,Part-time
+1002,P01002,43,South,High school,Unemployed
+1003,P01003,33,Central,High school,Full-time
+1004,P01004,41,West,High school,Part-time
+1005,P01005,39,East,High school,Full-time
+1006,P01006,40,Central,Some college,Unemployed
+1007,P01007,36,South,Degree,Part-time
+1008,P01008,57,West,Some college,Part-time
+1009,P01009,64,North,Some college,Part-time
+1010,P01010,49,Central,Less than high school,Part-time
+1011,P01011,21,Central,Some college,Unemployed
+1012,P01012,54,North,High school,Unemployed
+1013,P01013,53,North,High school,Unemployed
+1014,P01014,45,North,Degree,Unemployed
+1015,P01015,59,West,High school,Unemployed
+1016,P01016,30,Central,Degree,Unemployed
+1017,P01017,37,West,Less than high school,Part-time
+1018,P01018,40,North,Some college,Unemployed
+1019,P01019,28,North,Degree,Unemployed
+1020,P01020,31,West,Some college,Part-time
+1021,P01021,63,North,High school,Full-time
+1022,P01022,58,North,Degree,Unemployed
+1023,P01023,39,South,High school,Part-time
+1024,P01024,60,South,High school,Part-time
+1025,P01025,25,East,High school,Unemployed
+1026,P01026,62,North,High school,Unemployed
+1027,P01027,58,East,Less than high school,Part-time
+1028,P01028,42,North,Less than high school,Unemployed
+1029,P01029,33,South,Degree,Full-time
+1030,P01030,22,North,Some college,Part-time
+1031,P01031,52,Central,High school,Unemployed
+1032,P01032,35,Central,High school,Unemployed
+1033,P01033,30,Central,Degree,Part-time
+1034,P01034,60,Central,High school,Full-time
+1035,P01035,40,Central,Degree,Unemployed
+1036,P01036,63,North,High school,Unemployed
+1037,P01037,44,West,Less than high school,Unemployed
+1038,P01038,36,West,Less than high school,Part-time
+1039,P01039,55,South,Some college,Unemployed
+1040,P01040,48,West,Some college,Unemployed
+1041,P01041,45,Central,Degree,Part-time
+1042,P01042,30,South,High school,Unemployed
+1043,P01043,40,South,High school,Unemployed
+1044,P01044,33,East,Some college,Unemployed
+1045,P01045,31,East,Degree,Unemployed
+1046,P01046,56,East,High school,Unemployed
+1047,P01047,38,West,High school,Unemployed
+1048,P01048,62,South,Some college,Part-time
+1049,P01049,36,North,High school,Full-time
+1050,P01050,33,East,Some college,Full-time
+1051,P01051,44,Central,Less than high school,Unemployed
+1052,P01052,56,Central,Some college,Unemployed
+1053,P01053,57,South,Some college,Full-time
+1054,P01054,39,North,Degree,Unemployed
+1055,P01055,52,Central,High school,Unemployed
+1056,P01056,60,South,Some college,Unemployed
+1057,P01057,40,North,High school,Unemployed
+1058,P01058,23,Central,Degree,Unemployed
+1059,P01059,63,West,High school,Unemployed
+1060,P01060,59,Central,Some college,Part-time
+1061,P01061,64,North,Some college,Part-time
+1062,P01062,30,West,Degree,Unemployed
+1063,P01063,30,Central,Less than high school,Full-time
+1064,P01064,32,South,High school,Part-time
+1065,P01065,58,Central,High school,Unemployed
+1066,P01066,33,North,High school,Unemployed
+1067,P01067,37,South,High school,Unemployed
+1068,P01068,31,Central,High school,Full-time
+1069,P01069,61,North,Less than high school,Full-time
+1070,P01070,59,North,High school,Unemployed
+1071,P01071,51,North,High school,Part-time
+1072,P01072,38,South,High school,Unemployed
+1073,P01073,18,North,Degree,Part-time
+1074,P01074,64,South,Some college,Unemployed
+1075,P01075,25,East,High school,Unemployed
+1076,P01076,22,East,Some college,Unemployed
+1077,P01077,29,Central,High school,Unemployed
+1078,P01078,18,Central,Degree,Unemployed
+1079,P01079,36,South,Less than high school,Unemployed
+1080,P01080,19,East,Degree,Part-time
+1081,P01081,62,East,Some college,Unemployed
+1082,P01082,48,Central,Less than high school,Part-time
+1083,P01083,31,Central,High school,Part-time
+1084,P01084,38,West,High school,Unemployed
+1085,P01085,55,Central,Less than high school,Unemployed
+1086,P01086,41,West,Some college,Part-time
+1087,P01087,56,East,Less than high school,Part-time
+1088,P01088,49,West,Less than high school,Unemployed
+1089,P01089,65,South,Some college,Unemployed
+1090,P01090,40,North,Some college,Unemployed
+1091,P01091,25,West,Some college,Part-time
+1092,P01092,28,West,Some college,Unemployed
+1093,P01093,55,East,High school,Part-time
+1094,P01094,43,West,Some college,Unemployed
+1095,P01095,53,East,Some college,Part-time
+1096,P01096,39,Central,Some college,Unemployed
+1097,P01097,18,South,Some college,Full-time
+1098,P01098,56,North,High school,Unemployed
+1099,P01099,39,West,High school,Unemployed
+1100,P01100,35,North,Less than high school,Part-time
+1101,P01101,38,West,High school,Unemployed
+1102,P01102,20,North,High school,Unemployed
+1103,P01103,27,North,Degree,Unemployed
+1104,P01104,56,South,Degree,Unemployed
+1105,P01105,26,North,Degree,Unemployed
+1106,P01106,39,North,High school,Unemployed
+1107,P01107,18,West,High school,Unemployed
+1108,P01108,23,East,High school,Part-time
+1109,P01109,25,South,High school,Unemployed
+1110,P01110,18,Central,High school,Unemployed
+1111,P01111,57,East,High school,Part-time
+1112,P01112,19,South,High school,Unemployed
+1113,P01113,63,North,High school,Unemployed
+1114,P01114,46,North,Degree,Part-time
+1115,P01115,42,East,Degree,Unemployed
+1116,P01116,49,West,Less than high school,Unemployed
+1117,P01117,24,Central,Some college,Full-time
+1118,P01118,50,West,High school,Unemployed
+1119,P01119,62,East,High school,Unemployed
+1120,P01120,64,North,Degree,Full-time
+1121,P01121,57,West,Some college,Part-time
+1122,P01122,40,West,High school,Unemployed
+1123,P01123,31,Central,Some college,Unemployed
+1124,P01124,24,Central,High school,Unemployed
+1125,P01125,56,South,Less than high school,Part-time
+1126,P01126,38,West,High school,Unemployed
+1127,P01127,56,East,Some college,Unemployed
+1128,P01128,59,South,Less than high school,Unemployed
+1129,P01129,50,West,Some college,Unemployed
+1130,P01130,56,North,High school,Unemployed
+1131,P01131,51,Central,Some college,Part-time
+1132,P01132,56,West,Some college,Full-time
+1133,P01133,60,West,Degree,Unemployed
+1134,P01134,54,South,Degree,Unemployed
+1135,P01135,57,South,Less than high school,Unemployed
+1136,P01136,23,Central,High school,Unemployed
+1137,P01137,58,West,Some college,Unemployed
+1138,P01138,59,East,Some college,Unemployed
+1139,P01139,30,South,Less than high school,Unemployed
+1140,P01140,20,West,Some college,Part-time
+1141,P01141,42,South,High school,Unemployed
+1142,P01142,38,West,High school,Unemployed
+1143,P01143,24,South,Some college,Full-time
+1144,P01144,58,South,High school,Part-time
+1145,P01145,25,Central,Some college,Unemployed
+1146,P01146,42,East,Some college,Part-time
+1147,P01147,49,West,High school,Unemployed
+1148,P01148,19,West,High school,Full-time
+1149,P01149,20,Central,High school,Unemployed
+1150,P01150,63,South,Some college,Unemployed
+1151,P01151,36,West,Some college,Unemployed
+1152,P01152,36,Central,High school,Unemployed
+1153,P01153,48,Central,High school,Unemployed
+1154,P01154,42,Central,High school,Unemployed
+1155,P01155,46,North,High school,Full-time
+1156,P01156,41,West,Some college,Unemployed
+1157,P01157,18,Central,High school,Unemployed
+1158,P01158,62,West,Degree,Unemployed
+1159,P01159,34,South,Degree,Full-time
+1160,P01160,35,Central,Some college,Unemployed
+1161,P01161,49,East,High school,Unemployed
+1162,P01162,36,North,High school,Full-time
+1163,P01163,45,North,Degree,Unemployed
+1164,P01164,22,East,High school,Unemployed
+1165,P01165,51,East,High school,Unemployed
+1166,P01166,52,North,Some college,Unemployed
+1167,P01167,40,South,Less than high school,Part-time
+1168,P01168,58,Central,High school,Part-time
+1169,P01169,23,Central,High school,Full-time
+1170,P01170,33,East,Some college,Unemployed
+1171,P01171,43,South,Degree,Unemployed
+1172,P01172,48,Central,Less than high school,Unemployed
+1173,P01173,42,East,Some college,Unemployed
+1174,P01174,23,East,High school,Part-time
+1175,P01175,48,Central,High school,Unemployed
+1176,P01176,22,East,Some college,Full-time
+1177,P01177,34,South,High school,Part-time
+1178,P01178,65,North,Less than high school,Unemployed
+1179,P01179,52,West,Less than high school,Unemployed
+1180,P01180,19,North,Some college,Unemployed
+1181,P01181,29,West,Some college,Unemployed
+1182,P01182,39,Central,Some college,Unemployed
+1183,P01183,36,North,Less than high school,Unemployed
+1184,P01184,27,South,High school,Unemployed
+1185,P01185,28,South,Degree,Unemployed
+1186,P01186,42,North,High school,Part-time
+1187,P01187,31,East,Some college,Unemployed
+1188,P01188,41,West,High school,Unemployed
+1189,P01189,35,North,High school,Unemployed
+1190,P01190,53,East,High school,Unemployed
+1191,P01191,21,Central,Some college,Unemployed
+1192,P01192,53,Central,High school,Unemployed
+1193,P01193,34,South,High school,Unemployed
+1194,P01194,36,South,Less than high school,Full-time
+1195,P01195,64,East,Some college,Unemployed
+1196,P01196,60,Central,High school,Unemployed
+1197,P01197,58,East,Less than high school,Unemployed
+1198,P01198,30,North,Degree,Part-time
+1199,P01199,20,Central,Degree,Unemployed
+1200,P01200,26,Central,High school,Unemployed
+1201,P01201,38,North,High school,Unemployed
+1202,P01202,60,East,High school,Part-time
+1203,P01203,30,West,Some college,Unemployed
+1204,P01204,18,East,High school,Unemployed
+1205,P01205,23,North,Less than high school,Unemployed
+1206,P01206,37,East,Some college,Unemployed
+1207,P01207,57,East,High school,Unemployed
+1208,P01208,18,South,Some college,Part-time
+1209,P01209,57,North,High school,Unemployed
+1210,P01210,41,West,High school,Unemployed
+1211,P01211,24,Central,High school,Unemployed
+1212,P01212,22,South,Degree,Full-time
+1213,P01213,60,Central,High school,Unemployed
+1214,P01214,47,East,Less than high school,Unemployed
+1215,P01215,34,South,Degree,Part-time
+1216,P01216,35,South,High school,Unemployed
+1217,P01217,61,North,High school,Unemployed
+1218,P01218,45,South,High school,Unemployed
+1219,P01219,53,East,Some college,Unemployed
+1220,P01220,24,Central,High school,Full-time
+1221,P01221,44,East,High school,Unemployed
+1222,P01222,61,Central,Degree,Part-time
+1223,P01223,31,Central,Some college,Unemployed
+1224,P01224,26,South,Degree,Unemployed
+1225,P01225,44,East,Some college,Unemployed
+1226,P01226,38,Central,Degree,Unemployed
+1227,P01227,33,West,High school,Unemployed
+1228,P01228,30,South,High school,Full-time
+1229,P01229,53,East,Less than high school,Unemployed
+1230,P01230,37,South,High school,Part-time
+1231,P01231,59,South,Degree,Unemployed
+1232,P01232,50,South,High school,Unemployed
+1233,P01233,44,West,Less than high school,Unemployed
+1234,P01234,59,Central,Degree,Unemployed
+1235,P01235,33,North,Some college,Unemployed
+1236,P01236,60,East,Less than high school,Unemployed
+1237,P01237,63,South,Less than high school,Full-time
+1238,P01238,53,West,Less than high school,Unemployed
+1239,P01239,47,West,Some college,Unemployed
+1240,P01240,23,Central,High school,Unemployed
+1241,P01241,29,South,Less than high school,Unemployed
+1242,P01242,30,Central,Some college,Part-time
+1243,P01243,44,West,Some college,Part-time
+1244,P01244,63,South,High school,Full-time
+1245,P01245,40,South,High school,Unemployed
+1246,P01246,20,West,Some college,Part-time
+1247,P01247,45,Central,Some college,Unemployed
+1248,P01248,37,South,Some college,Part-time
+1249,P01249,49,East,Some college,Unemployed
+1250,P01250,40,South,Some college,Part-time
+1251,P01251,65,South,High school,Unemployed
+1252,P01252,34,West,Some college,Full-time
+1253,P01253,30,East,Degree,Unemployed
+1254,P01254,43,Central,High school,Part-time
+1255,P01255,38,Central,High school,Unemployed
+1256,P01256,38,West,High school,Full-time
+1257,P01257,27,West,Less than high school,Unemployed
+1258,P01258,28,West,Some college,Unemployed
+1259,P01259,36,South,Some college,Unemployed
+1260,P01260,41,Central,High school,Unemployed
+1261,P01261,64,West,High school,Unemployed
+1262,P01262,56,Central,Degree,Part-time
+1263,P01263,54,North,Degree,Unemployed
+1264,P01264,18,Central,High school,Unemployed
+1265,P01265,20,South,Degree,Full-time
+1266,P01266,31,East,Some college,Part-time
+1267,P01267,55,East,Degree,Unemployed
+1268,P01268,62,West,Degree,Part-time
+1269,P01269,32,North,High school,Unemployed
+1270,P01270,55,East,High school,Unemployed
+1271,P01271,35,West,High school,Unemployed
+1272,P01272,24,North,Degree,Unemployed
+1273,P01273,21,West,High school,Full-time
+1274,P01274,37,East,High school,Unemployed
+1275,P01275,61,South,Degree,Part-time
+1276,P01276,22,West,High school,Unemployed
+1277,P01277,38,East,High school,Unemployed
+1278,P01278,53,North,High school,Part-time
+1279,P01279,41,Central,Some college,Part-time
+1280,P01280,20,West,High school,Unemployed
+1281,P01281,22,South,High school,Unemployed
+1282,P01282,25,North,Some college,Unemployed
+1283,P01283,37,Central,High school,Unemployed
+1284,P01284,22,Central,Some college,Unemployed
+1285,P01285,20,North,Degree,Unemployed
+1286,P01286,48,South,Some college,Unemployed
+1287,P01287,20,Central,High school,Part-time
+1288,P01288,62,East,Degree,Unemployed
+1289,P01289,61,Central,Some college,Unemployed
+1290,P01290,22,Central,Degree,Part-time
+1291,P01291,18,West,High school,Unemployed
+1292,P01292,22,Central,High school,Unemployed
+1293,P01293,18,Central,High school,Unemployed
+1294,P01294,33,East,High school,Unemployed
+1295,P01295,30,West,Less than high school,Unemployed
+1296,P01296,38,South,Less than high school,Full-time
+1297,P01297,42,North,Less than high school,Unemployed
+1298,P01298,28,West,Degree,Part-time
+1299,P01299,42,North,High school,Part-time
+1300,P01300,21,South,Some college,Unemployed
+1301,P01301,32,North,Some college,Unemployed
+1302,P01302,42,East,Some college,Unemployed
+1303,P01303,65,North,Less than high school,Unemployed
+1304,P01304,48,West,Some college,Unemployed
+1305,P01305,62,North,Some college,Unemployed
+1306,P01306,28,Central,High school,Full-time
+1307,P01307,35,East,Some college,Unemployed
+1308,P01308,45,Central,High school,Part-time
+1309,P01309,40,North,Some college,Part-time
+1310,P01310,54,East,Some college,Unemployed
+1311,P01311,24,North,Some college,Part-time
+1312,P01312,34,West,High school,Unemployed
+1313,P01313,22,West,Degree,Full-time
+1314,P01314,44,South,High school,Unemployed
+1315,P01315,23,West,High school,Unemployed
+1316,P01316,44,West,Degree,Unemployed
+1317,P01317,58,East,Some college,Unemployed
+1318,P01318,34,North,High school,Full-time
+1319,P01319,56,South,High school,Full-time
+1320,P01320,45,North,Some college,Unemployed
+1321,P01321,31,Central,Degree,Unemployed
+1322,P01322,52,East,Degree,Full-time
+1323,P01323,55,South,Less than high school,Unemployed
+1324,P01324,45,South,Less than high school,Unemployed
+1325,P01325,40,West,Degree,Unemployed
+1326,P01326,26,North,Some college,Unemployed
+1327,P01327,18,East,Degree,Unemployed
+1328,P01328,55,North,Some college,Unemployed
+1329,P01329,46,South,Less than high school,Unemployed
+1330,P01330,18,South,Degree,Part-time
+1331,P01331,57,Central,High school,Unemployed
+1332,P01332,45,East,Some college,Unemployed
+1333,P01333,28,Central,Some college,Full-time
+1334,P01334,29,West,Degree,Unemployed
+1335,P01335,54,Central,Degree,Unemployed
+1336,P01336,62,North,Less than high school,Part-time
+1337,P01337,21,West,High school,Part-time
+1338,P01338,62,Central,Degree,Unemployed
+1339,P01339,52,North,High school,Part-time
+1340,P01340,19,East,Less than high school,Part-time
+1341,P01341,21,West,Some college,Part-time
+1342,P01342,27,East,High school,Full-time
+1343,P01343,18,South,Less than high school,Unemployed
+1344,P01344,41,Central,Less than high school,Part-time
+1345,P01345,20,South,Degree,Unemployed
+1346,P01346,37,North,Degree,Part-time
+1347,P01347,26,Central,High school,Unemployed
+1348,P01348,61,East,Degree,Part-time
+1349,P01349,38,South,Some college,Unemployed
+1350,P01350,63,Central,Less than high school,Unemployed
+1351,P01351,34,East,Some college,Unemployed
+1352,P01352,64,South,Less than high school,Unemployed
+1353,P01353,52,West,Degree,Part-time
+1354,P01354,52,South,Some college,Unemployed
+1355,P01355,45,West,High school,Unemployed
+1356,P01356,65,East,Degree,Unemployed
+1357,P01357,30,North,High school,Unemployed
+1358,P01358,33,East,Some college,Unemployed
+1359,P01359,46,Central,Degree,Unemployed
+1360,P01360,42,South,Some college,Unemployed
+1361,P01361,46,South,Some college,Unemployed
+1362,P01362,18,North,High school,Unemployed
+1363,P01363,64,North,Some college,Unemployed
+1364,P01364,29,West,High school,Full-time
+1365,P01365,41,Central,Some college,Unemployed
+1366,P01366,38,North,High school,Unemployed
+1367,P01367,56,East,High school,Unemployed
+1368,P01368,55,West,Degree,Unemployed
+1369,P01369,20,South,High school,Unemployed
+1370,P01370,41,West,Some college,Part-time
+1371,P01371,24,Central,Some college,Unemployed
+1372,P01372,32,South,High school,Unemployed
+1373,P01373,57,Central,Degree,Unemployed
+1374,P01374,49,North,High school,Unemployed
+1375,P01375,26,East,Less than high school,Full-time
+1376,P01376,38,North,High school,Unemployed
+1377,P01377,25,West,Less than high school,Unemployed
+1378,P01378,65,South,Degree,Unemployed
+1379,P01379,44,South,Some college,Part-time
+1380,P01380,48,North,High school,Part-time
+1381,P01381,58,Central,Degree,Unemployed
+1382,P01382,21,Central,High school,Unemployed
+1383,P01383,39,East,Degree,Unemployed
+1384,P01384,40,Central,Less than high school,Unemployed
+1385,P01385,19,East,High school,Unemployed
+1386,P01386,44,North,Some college,Unemployed
+1387,P01387,64,Central,Some college,Part-time
+1388,P01388,63,North,Some college,Unemployed
+1389,P01389,53,West,High school,Unemployed
+1390,P01390,18,West,Some college,Part-time
+1391,P01391,38,South,Less than high school,Part-time
+1392,P01392,49,West,Degree,Part-time
+1393,P01393,21,East,Some college,Part-time
+1394,P01394,40,Central,High school,Unemployed
+1395,P01395,38,West,Degree,Unemployed
+1396,P01396,59,West,High school,Unemployed
+1397,P01397,39,South,High school,Unemployed
+1398,P01398,60,West,High school,Part-time
+1399,P01399,36,West,Some college,Unemployed
+1400,P01400,33,West,High school,Unemployed
+1401,P01401,21,East,Some college,Unemployed
+1402,P01402,62,East,Some college,Part-time
+1403,P01403,19,East,Some college,Unemployed
+1404,P01404,43,South,Less than high school,Part-time
+1405,P01405,25,West,Some college,Part-time
+1406,P01406,49,West,Some college,Unemployed
+1407,P01407,53,East,High school,Unemployed
+1408,P01408,49,Central,Degree,Part-time
+1409,P01409,38,North,Degree,Part-time
+1410,P01410,32,Central,High school,Unemployed
+1411,P01411,57,South,Some college,Unemployed
+1412,P01412,20,Central,Less than high school,Unemployed
+1413,P01413,18,West,High school,Unemployed
+1414,P01414,44,West,Some college,Unemployed
+1415,P01415,28,East,High school,Full-time
+1416,P01416,58,West,Some college,Unemployed
+1417,P01417,51,Central,Less than high school,Unemployed
+1418,P01418,29,East,Some college,Full-time
+1419,P01419,38,North,Less than high school,Unemployed
+1420,P01420,63,East,Some college,Unemployed
+1421,P01421,32,West,Some college,Part-time
+1422,P01422,60,North,High school,Unemployed
+1423,P01423,25,North,High school,Unemployed
+1424,P01424,43,East,High school,Full-time
+1425,P01425,48,Central,Less than high school,Part-time
+1426,P01426,35,East,Less than high school,Unemployed
+1427,P01427,53,West,Some college,Unemployed
+1428,P01428,59,South,Less than high school,Unemployed
+1429,P01429,57,Central,High school,Unemployed
+1430,P01430,20,North,High school,Unemployed
+1431,P01431,64,East,Less than high school,Unemployed
+1432,P01432,45,North,Degree,Part-time
+1433,P01433,44,North,Less than high school,Part-time
+1434,P01434,58,Central,High school,Unemployed
+1435,P01435,65,Central,High school,Full-time
+1436,P01436,52,Central,High school,Unemployed
+1437,P01437,64,South,Less than high school,Part-time
+1438,P01438,21,East,Less than high school,Part-time
+1439,P01439,22,North,Some college,Unemployed
+1440,P01440,56,South,Degree,Unemployed
+1441,P01441,30,North,Some college,Unemployed
+1442,P01442,37,West,Some college,Unemployed
+1443,P01443,36,East,High school,Unemployed
+1444,P01444,41,East,Degree,Unemployed
+1445,P01445,48,South,Degree,Unemployed
+1446,P01446,18,East,Some college,Unemployed
+1447,P01447,24,North,Some college,Unemployed
+1448,P01448,32,Central,Less than high school,Unemployed
+1449,P01449,26,East,Some college,Unemployed
+1450,P01450,57,North,Degree,Unemployed
+1451,P01451,21,North,Less than high school,Unemployed
+1452,P01452,21,North,High school,Unemployed
+1453,P01453,48,West,High school,Unemployed
+1454,P01454,60,South,High school,Part-time
+1455,P01455,54,Central,High school,Unemployed
+1456,P01456,55,West,High school,Part-time
+1457,P01457,30,North,Less than high school,Full-time
+1458,P01458,31,Central,Some college,Unemployed
+1459,P01459,38,North,Less than high school,Unemployed
+1460,P01460,21,West,Degree,Unemployed
+1461,P01461,33,West,High school,Full-time
+1462,P01462,58,South,Some college,Unemployed
+1463,P01463,43,East,High school,Unemployed
+1464,P01464,29,Central,Some college,Unemployed
+1465,P01465,46,South,High school,Full-time
+1466,P01466,65,North,Degree,Unemployed
+1467,P01467,57,North,Some college,Part-time
+1468,P01468,63,East,Degree,Part-time
+1469,P01469,54,East,Some college,Unemployed
+1470,P01470,27,South,High school,Unemployed
+1471,P01471,27,South,High school,Unemployed
+1472,P01472,36,South,Less than high school,Unemployed
+1473,P01473,22,East,Some college,Full-time
+1474,P01474,26,North,High school,Part-time
+1475,P01475,30,South,Degree,Unemployed
+1476,P01476,36,West,Some college,Full-time
+1477,P01477,43,East,Less than high school,Part-time
+1478,P01478,24,West,High school,Part-time
+1479,P01479,52,Central,Less than high school,Unemployed
+1480,P01480,22,South,Less than high school,Unemployed
+1481,P01481,58,South,Less than high school,Unemployed
+1482,P01482,29,West,High school,Unemployed
+1483,P01483,62,South,Some college,Unemployed
+1484,P01484,24,East,Some college,Unemployed
+1485,P01485,47,North,Degree,Unemployed
+1486,P01486,46,West,Degree,Unemployed
+1487,P01487,29,North,High school,Unemployed
+1488,P01488,57,East,Degree,Unemployed
+1489,P01489,42,North,High school,Unemployed
+1490,P01490,43,North,High school,Unemployed
+1491,P01491,23,East,Some college,Unemployed
+1492,P01492,50,North,Some college,Part-time
+1493,P01493,60,Central,High school,Unemployed
+1494,P01494,28,North,High school,Unemployed
+1495,P01495,61,Central,Less than high school,Unemployed
+1496,P01496,57,West,High school,Unemployed
+1497,P01497,62,West,High school,Unemployed
+1498,P01498,58,East,Some college,Part-time
+1499,P01499,30,East,High school,Part-time
+1500,P01500,19,South,High school,Part-time
+1501,P01501,33,South,High school,Unemployed
+1502,P01502,19,East,Less than high school,Unemployed
+1503,P01503,53,West,Some college,Part-time
+1504,P01504,47,West,Less than high school,Unemployed
+1505,P01505,22,South,High school,Unemployed
+1506,P01506,44,West,Less than high school,Part-time
+1507,P01507,44,Central,Less than high school,Unemployed
+1508,P01508,51,North,Some college,Unemployed
+1509,P01509,18,South,Some college,Part-time
+1510,P01510,56,South,Some college,Unemployed
+1511,P01511,36,North,High school,Unemployed
+1512,P01512,63,Central,Less than high school,Unemployed
+1513,P01513,19,South,Some college,Unemployed
+1514,P01514,28,West,High school,Unemployed
+1515,P01515,50,North,High school,Unemployed
+1516,P01516,63,West,High school,Unemployed
+1517,P01517,50,Central,High school,Full-time
+1518,P01518,35,North,High school,Unemployed
+1519,P01519,51,West,Degree,Part-time
+1520,P01520,21,South,Degree,Unemployed
+1521,P01521,63,North,Some college,Unemployed
+1522,P01522,26,South,Some college,Part-time
+1523,P01523,37,South,High school,Unemployed
+1524,P01524,29,South,Some college,Unemployed
+1525,P01525,61,South,High school,Unemployed
+1526,P01526,45,East,High school,Part-time
+1527,P01527,54,East,Degree,Unemployed
+1528,P01528,22,Central,High school,Unemployed
+1529,P01529,34,West,Less than high school,Unemployed
+1530,P01530,58,South,Some college,Unemployed
+1531,P01531,58,North,Some college,Unemployed
+1532,P01532,46,North,Less than high school,Part-time
+1533,P01533,60,North,High school,Unemployed
+1534,P01534,44,South,High school,Part-time
+1535,P01535,25,Central,Some college,Unemployed
+1536,P01536,48,North,High school,Unemployed
+1537,P01537,63,East,High school,Unemployed
+1538,P01538,59,Central,Less than high school,Unemployed
+1539,P01539,37,East,High school,Unemployed
+1540,P01540,43,South,Less than high school,Unemployed
+1541,P01541,63,West,Less than high school,Unemployed
+1542,P01542,53,North,Some college,Part-time
+1543,P01543,21,West,High school,Part-time
+1544,P01544,26,Central,High school,Unemployed
+1545,P01545,59,Central,Some college,Unemployed
+1546,P01546,31,Central,Less than high school,Full-time
+1547,P01547,51,South,Some college,Full-time
+1548,P01548,60,East,Some college,Unemployed
+1549,P01549,42,Central,High school,Part-time
+1550,P01550,28,East,Degree,Unemployed
+1551,P01551,62,West,Degree,Unemployed
+1552,P01552,30,West,Some college,Unemployed
+1553,P01553,29,Central,High school,Unemployed
+1554,P01554,47,Central,Some college,Unemployed
+1555,P01555,61,South,Less than high school,Unemployed
+1556,P01556,60,South,Degree,Unemployed
+1557,P01557,38,South,Some college,Part-time
+1558,P01558,49,South,Less than high school,Unemployed
+1559,P01559,21,Central,High school,Unemployed
+1560,P01560,34,South,Degree,Unemployed
+1561,P01561,63,West,High school,Part-time
+1562,P01562,26,North,Some college,Unemployed
+1563,P01563,54,North,High school,Unemployed
+1564,P01564,43,North,Some college,Part-time
+1565,P01565,61,West,High school,Full-time
+1566,P01566,43,West,Some college,Full-time
+1567,P01567,50,West,Less than high school,Part-time
+1568,P01568,21,South,High school,Unemployed
+1569,P01569,54,South,Less than high school,Unemployed
+1570,P01570,45,Central,Some college,Unemployed
+1571,P01571,43,South,High school,Full-time
+1572,P01572,41,North,High school,Unemployed
+1573,P01573,22,Central,Some college,Full-time
+1574,P01574,18,Central,High school,Unemployed
+1575,P01575,36,West,Degree,Unemployed
+1576,P01576,56,East,High school,Unemployed
+1577,P01577,44,East,Some college,Unemployed
+1578,P01578,34,West,High school,Unemployed
+1579,P01579,51,Central,High school,Unemployed
+1580,P01580,23,Central,High school,Unemployed
+1581,P01581,34,Central,High school,Unemployed
+1582,P01582,22,Central,Less than high school,Part-time
+1583,P01583,65,South,High school,Unemployed
+1584,P01584,57,East,High school,Unemployed
+1585,P01585,25,South,Less than high school,Unemployed
+1586,P01586,25,East,High school,Part-time
+1587,P01587,20,East,Some college,Unemployed
+1588,P01588,52,West,High school,Unemployed
+1589,P01589,27,South,Some college,Unemployed
+1590,P01590,23,Central,Some college,Full-time
+1591,P01591,37,West,Less than high school,Part-time
+1592,P01592,32,East,High school,Part-time
+1593,P01593,36,Central,High school,Unemployed
+1594,P01594,57,North,Some college,Full-time
+1595,P01595,52,North,Some college,Full-time
+1596,P01596,63,East,High school,Part-time
+1597,P01597,50,Central,High school,Unemployed
+1598,P01598,51,South,Less than high school,Unemployed
+1599,P01599,46,East,Some college,Unemployed
+1600,P01600,37,North,Less than high school,Unemployed
+1601,P01601,22,South,Less than high school,Unemployed
+1602,P01602,50,West,Degree,Unemployed
+1603,P01603,38,East,Less than high school,Unemployed
+1604,P01604,46,North,High school,Unemployed
+1605,P01605,38,East,High school,Unemployed
+1606,P01606,21,South,Degree,Unemployed
+1607,P01607,52,North,Some college,Unemployed
+1608,P01608,55,South,High school,Unemployed
+1609,P01609,33,South,High school,Unemployed
+1610,P01610,59,South,Some college,Unemployed
+1611,P01611,44,North,Some college,Part-time
+1612,P01612,36,East,Less than high school,Unemployed
+1613,P01613,61,Central,High school,Unemployed
+1614,P01614,54,North,Degree,Part-time
+1615,P01615,46,West,High school,Unemployed
+1616,P01616,46,East,High school,Unemployed
+1617,P01617,18,West,Some college,Full-time
+1618,P01618,29,East,High school,Part-time
+1619,P01619,41,South,Some college,Unemployed
+1620,P01620,52,North,Some college,Unemployed
+1621,P01621,37,South,High school,Unemployed
+1622,P01622,60,North,Less than high school,Unemployed
+1623,P01623,45,South,Some college,Full-time
+1624,P01624,31,West,Some college,Unemployed
+1625,P01625,40,North,High school,Unemployed
+1626,P01626,57,South,High school,Unemployed
+1627,P01627,35,East,High school,Unemployed
+1628,P01628,51,West,Some college,Unemployed
+1629,P01629,18,South,Some college,Unemployed
+1630,P01630,48,Central,Degree,Part-time
+1631,P01631,36,West,Less than high school,Unemployed
+1632,P01632,48,Central,Degree,Part-time
+1633,P01633,23,Central,High school,Part-time
+1634,P01634,52,South,High school,Unemployed
+1635,P01635,51,Central,High school,Unemployed
+1636,P01636,29,East,High school,Unemployed
+1637,P01637,26,South,High school,Unemployed
+1638,P01638,24,North,High school,Part-time
+1639,P01639,40,East,High school,Unemployed
+1640,P01640,34,East,High school,Unemployed
+1641,P01641,58,East,High school,Part-time
+1642,P01642,20,West,High school,Unemployed
+1643,P01643,54,North,Less than high school,Unemployed
+1644,P01644,39,South,Some college,Unemployed
+1645,P01645,35,East,Some college,Part-time
+1646,P01646,42,West,Less than high school,Unemployed
+1647,P01647,29,North,High school,Unemployed
+1648,P01648,60,North,High school,Unemployed
+1649,P01649,61,South,Degree,Unemployed
+1650,P01650,59,South,Some college,Full-time
+1651,P01651,19,Central,High school,Part-time
+1652,P01652,45,West,Some college,Unemployed
+1653,P01653,50,Central,Some college,Full-time
+1654,P01654,40,South,High school,Unemployed
+1655,P01655,65,South,Some college,Unemployed
+1656,P01656,27,South,Some college,Unemployed
+1657,P01657,32,East,Less than high school,Unemployed
+1658,P01658,47,East,Some college,Unemployed
+1659,P01659,51,Central,Some college,Unemployed
+1660,P01660,20,Central,Degree,Unemployed
+1661,P01661,20,West,Some college,Unemployed
+1662,P01662,25,West,High school,Part-time
+1663,P01663,58,West,High school,Part-time
+1664,P01664,26,South,Degree,Part-time
+1665,P01665,61,East,Some college,Full-time
+1666,P01666,21,East,Some college,Unemployed
+1667,P01667,48,East,Some college,Unemployed
+1668,P01668,33,Central,Some college,Part-time
+1669,P01669,27,Central,Degree,Part-time
+1670,P01670,59,South,Some college,Unemployed
+1671,P01671,27,East,High school,Full-time
+1672,P01672,43,North,Some college,Part-time
+1673,P01673,21,North,High school,Unemployed
+1674,P01674,35,Central,Degree,Part-time
+1675,P01675,46,South,High school,Unemployed
+1676,P01676,60,Central,Some college,Unemployed
+1677,P01677,64,East,High school,Unemployed
+1678,P01678,57,East,Some college,Unemployed
+1679,P01679,29,North,Some college,Unemployed
+1680,P01680,27,North,Degree,Unemployed
+1681,P01681,61,North,Less than high school,Unemployed
+1682,P01682,62,North,Degree,Full-time
+1683,P01683,20,West,Degree,Unemployed
+1684,P01684,20,West,Degree,Part-time
+1685,P01685,28,Central,Some college,Unemployed
+1686,P01686,55,North,Some college,Part-time
+1687,P01687,59,West,High school,Unemployed
+1688,P01688,46,Central,Degree,Part-time
+1689,P01689,32,West,Degree,Unemployed
+1690,P01690,31,North,High school,Unemployed
+1691,P01691,40,Central,High school,Unemployed
+1692,P01692,28,Central,Some college,Unemployed
+1693,P01693,62,South,High school,Unemployed
+1694,P01694,64,Central,High school,Unemployed
+1695,P01695,25,Central,Less than high school,Unemployed
+1696,P01696,42,Central,High school,Unemployed
+1697,P01697,44,East,Degree,Full-time
+1698,P01698,28,South,Degree,Part-time
+1699,P01699,44,East,Less than high school,Part-time
+1700,P01700,51,West,High school,Full-time
+1701,P01701,48,West,Less than high school,Unemployed
+1702,P01702,57,Central,High school,Full-time
+1703,P01703,54,East,High school,Part-time
+1704,P01704,58,North,Some college,Unemployed
+1705,P01705,58,North,Degree,Unemployed
+1706,P01706,28,North,High school,Unemployed
+1707,P01707,41,North,Degree,Unemployed
+1708,P01708,19,West,Some college,Unemployed
+1709,P01709,64,North,High school,Full-time
+1710,P01710,29,West,Less than high school,Unemployed
+1711,P01711,65,West,High school,Part-time
+1712,P01712,60,North,High school,Unemployed
+1713,P01713,54,North,High school,Unemployed
+1714,P01714,44,West,High school,Unemployed
+1715,P01715,29,West,High school,Full-time
+1716,P01716,25,Central,High school,Part-time
+1717,P01717,63,South,High school,Unemployed
+1718,P01718,32,East,High school,Unemployed
+1719,P01719,32,West,High school,Unemployed
+1720,P01720,25,North,Some college,Unemployed
+1721,P01721,45,Central,High school,Unemployed
+1722,P01722,28,North,High school,Unemployed
+1723,P01723,57,East,High school,Part-time
+1724,P01724,39,South,High school,Unemployed
+1725,P01725,43,North,Some college,Unemployed
+1726,P01726,31,West,Degree,Part-time
+1727,P01727,25,West,High school,Unemployed
+1728,P01728,19,West,Less than high school,Part-time
+1729,P01729,54,North,Some college,Part-time
+1730,P01730,22,East,High school,Part-time
+1731,P01731,39,East,Degree,Unemployed
+1732,P01732,32,South,High school,Unemployed
+1733,P01733,23,West,High school,Unemployed
+1734,P01734,28,West,High school,Part-time
+1735,P01735,61,South,High school,Unemployed
+1736,P01736,40,Central,High school,Unemployed
+1737,P01737,38,East,Some college,Unemployed
+1738,P01738,51,East,Some college,Unemployed
+1739,P01739,34,West,Less than high school,Unemployed
+1740,P01740,33,West,High school,Part-time
+1741,P01741,57,East,High school,Unemployed
+1742,P01742,59,East,Less than high school,Unemployed
+1743,P01743,37,Central,Some college,Unemployed
+1744,P01744,54,Central,High school,Unemployed
+1745,P01745,22,East,High school,Unemployed
+1746,P01746,23,Central,Degree,Unemployed
+1747,P01747,31,South,High school,Unemployed
+1748,P01748,62,South,Some college,Part-time
+1749,P01749,53,South,Some college,Unemployed
+1750,P01750,28,Central,Less than high school,Unemployed
+1751,P01751,58,North,Some college,Unemployed
+1752,P01752,27,West,Some college,Unemployed
+1753,P01753,31,East,Less than high school,Unemployed
+1754,P01754,23,West,Less than high school,Unemployed
+1755,P01755,64,Central,High school,Unemployed
+1756,P01756,21,Central,Some college,Part-time
+1757,P01757,18,South,High school,Full-time
+1758,P01758,61,South,High school,Unemployed
+1759,P01759,28,Central,Less than high school,Unemployed
+1760,P01760,27,North,Some college,Unemployed
+1761,P01761,51,West,High school,Part-time
+1762,P01762,59,Central,Some college,Unemployed
+1763,P01763,57,East,High school,Full-time
+1764,P01764,47,South,Some college,Unemployed
+1765,P01765,52,West,Less than high school,Unemployed
+1766,P01766,49,South,Degree,Part-time
+1767,P01767,33,North,Some college,Unemployed
+1768,P01768,51,North,High school,Unemployed
+1769,P01769,60,North,Some college,Unemployed
+1770,P01770,35,South,Less than high school,Unemployed
+1771,P01771,21,South,Some college,Unemployed
+1772,P01772,41,East,High school,Part-time
+1773,P01773,55,North,High school,Part-time
+1774,P01774,24,Central,Some college,Unemployed
+1775,P01775,24,West,Some college,Part-time
+1776,P01776,31,North,Some college,Unemployed
+1777,P01777,54,Central,Some college,Part-time
+1778,P01778,30,East,Some college,Part-time
+1779,P01779,55,North,High school,Part-time
+1780,P01780,36,East,High school,Unemployed
+1781,P01781,38,North,Some college,Part-time
+1782,P01782,52,West,Degree,Part-time
+1783,P01783,24,West,Some college,Unemployed
+1784,P01784,63,West,Less than high school,Full-time
+1785,P01785,29,West,Degree,Unemployed
+1786,P01786,33,East,Some college,Part-time
+1787,P01787,30,North,High school,Unemployed
+1788,P01788,48,South,Some college,Unemployed
+1789,P01789,47,East,High school,Unemployed
+1790,P01790,62,North,Some college,Unemployed
+1791,P01791,40,North,Less than high school,Unemployed
+1792,P01792,61,Central,High school,Full-time
+1793,P01793,45,West,Less than high school,Unemployed
+1794,P01794,49,East,Degree,Part-time
+1795,P01795,56,North,High school,Unemployed
+1796,P01796,37,East,Degree,Part-time
+1797,P01797,65,West,Less than high school,Unemployed
+1798,P01798,65,Central,Degree,Part-time
+1799,P01799,55,Central,High school,Part-time
+1800,P01800,57,West,High school,Unemployed
+1801,P01801,43,North,Degree,Unemployed
+1802,P01802,19,North,Degree,Unemployed
+1803,P01803,34,Central,Less than high school,Unemployed
+1804,P01804,51,Central,Less than high school,Unemployed
+1805,P01805,18,East,Some college,Unemployed
+1806,P01806,52,East,Degree,Unemployed
+1807,P01807,43,East,High school,Unemployed
+1808,P01808,34,North,Some college,Unemployed
+1809,P01809,31,South,High school,Unemployed
+1810,P01810,26,Central,High school,Part-time
+1811,P01811,61,Central,Less than high school,Full-time
+1812,P01812,63,Central,Some college,Part-time
+1813,P01813,42,North,High school,Unemployed
+1814,P01814,24,West,High school,Unemployed
+1815,P01815,21,North,High school,Unemployed
+1816,P01816,24,South,Some college,Part-time
+1817,P01817,38,West,Less than high school,Unemployed
+1818,P01818,42,East,High school,Unemployed
+1819,P01819,19,North,High school,Unemployed
+1820,P01820,29,North,Degree,Unemployed
+1821,P01821,59,Central,High school,Unemployed
+1822,P01822,43,West,Some college,Unemployed
+1823,P01823,51,South,Some college,Unemployed
+1824,P01824,20,South,High school,Unemployed
+1825,P01825,59,South,Some college,Full-time
+1826,P01826,57,South,High school,Part-time
+1827,P01827,64,East,High school,Unemployed
+1828,P01828,61,West,High school,Part-time
+1829,P01829,25,West,Degree,Unemployed
+1830,P01830,45,East,Less than high school,Unemployed
+1831,P01831,45,East,High school,Part-time
+1832,P01832,50,North,Some college,Part-time
+1833,P01833,28,North,Less than high school,Part-time
+1834,P01834,59,West,High school,Unemployed
+1835,P01835,47,East,Some college,Full-time
+1836,P01836,28,Central,Some college,Unemployed
+1837,P01837,46,North,Some college,Part-time
+1838,P01838,51,South,Less than high school,Part-time
+1839,P01839,19,North,High school,Part-time
+1840,P01840,39,North,High school,Unemployed
+1841,P01841,62,North,Some college,Unemployed
+1842,P01842,29,North,High school,Part-time
+1843,P01843,48,West,High school,Unemployed
+1844,P01844,45,West,Some college,Unemployed
+1845,P01845,56,East,Degree,Part-time
+1846,P01846,33,West,High school,Unemployed
+1847,P01847,50,West,High school,Unemployed
+1848,P01848,60,East,Less than high school,Unemployed
+1849,P01849,18,West,Some college,Part-time
+1850,P01850,27,East,High school,Full-time
+1851,P01851,49,West,Less than high school,Unemployed
+1852,P01852,47,East,Degree,Part-time
+1853,P01853,63,North,High school,Unemployed
+1854,P01854,20,South,Some college,Part-time
+1855,P01855,49,North,Some college,Part-time
+1856,P01856,55,Central,Some college,Part-time
+1857,P01857,44,West,Some college,Unemployed
+1858,P01858,43,Central,Less than high school,Part-time
+1859,P01859,26,East,Some college,Unemployed
+1860,P01860,40,West,High school,Unemployed
+1861,P01861,23,West,Some college,Part-time
+1862,P01862,57,Central,Some college,Part-time
+1863,P01863,51,North,High school,Unemployed
+1864,P01864,55,North,Less than high school,Part-time
+1865,P01865,41,West,Less than high school,Unemployed
+1866,P01866,45,South,Less than high school,Unemployed
+1867,P01867,42,East,High school,Unemployed
+1868,P01868,30,South,Less than high school,Unemployed
+1869,P01869,40,West,Degree,Unemployed
+1870,P01870,21,East,High school,Unemployed
+1871,P01871,37,East,High school,Part-time
+1872,P01872,34,Central,Some college,Unemployed
+1873,P01873,53,South,Degree,Unemployed
+1874,P01874,62,East,Some college,Unemployed
+1875,P01875,24,Central,Degree,Full-time
+1876,P01876,36,South,Some college,Unemployed
+1877,P01877,62,Central,Less than high school,Unemployed
+1878,P01878,56,East,Degree,Unemployed
+1879,P01879,22,West,High school,Part-time
+1880,P01880,32,North,Less than high school,Part-time
+1881,P01881,49,East,Some college,Unemployed
+1882,P01882,39,West,Some college,Unemployed
+1883,P01883,27,East,Less than high school,Part-time
+1884,P01884,24,West,High school,Unemployed
+1885,P01885,60,Central,Less than high school,Unemployed
+1886,P01886,52,South,High school,Unemployed
+1887,P01887,52,North,Degree,Part-time
+1888,P01888,47,East,Less than high school,Full-time
+1889,P01889,25,Central,Some college,Unemployed
+1890,P01890,49,Central,High school,Part-time
+1891,P01891,32,West,Some college,Unemployed
+1892,P01892,50,Central,High school,Part-time
+1893,P01893,51,West,Some college,Unemployed
+1894,P01894,26,Central,Some college,Unemployed
+1895,P01895,26,North,Degree,Unemployed
+1896,P01896,59,Central,High school,Unemployed
+1897,P01897,27,North,Less than high school,Part-time
+1898,P01898,25,Central,High school,Full-time
+1899,P01899,30,South,Some college,Unemployed
+1900,P01900,43,South,High school,Unemployed
+1901,P01901,51,South,Less than high school,Part-time
+1902,P01902,41,North,High school,Unemployed
+1903,P01903,39,West,High school,Unemployed
+1904,P01904,44,West,High school,Unemployed
+1905,P01905,20,Central,High school,Unemployed
+1906,P01906,33,North,Some college,Unemployed
+1907,P01907,38,East,High school,Unemployed
+1908,P01908,63,West,Less than high school,Unemployed
+1909,P01909,60,West,High school,Unemployed
+1910,P01910,41,South,Degree,Unemployed
+1911,P01911,35,West,Some college,Part-time
+1912,P01912,38,South,Some college,Part-time
+1913,P01913,24,West,Some college,Unemployed
+1914,P01914,51,North,Degree,Part-time
+1915,P01915,33,West,Some college,Unemployed
+1916,P01916,45,West,Some college,Part-time
+1917,P01917,36,North,Some college,Unemployed
+1918,P01918,42,Central,Less than high school,Unemployed
+1919,P01919,53,West,High school,Unemployed
+1920,P01920,47,South,Some college,Unemployed
+1921,P01921,46,West,Degree,Part-time
+1922,P01922,58,South,High school,Unemployed
+1923,P01923,38,North,High school,Unemployed
+1924,P01924,27,West,High school,Unemployed
+1925,P01925,54,East,High school,Unemployed
+1926,P01926,36,Central,High school,Part-time
+1927,P01927,45,Central,Some college,Part-time
+1928,P01928,51,Central,Less than high school,Unemployed
+1929,P01929,51,South,High school,Unemployed
+1930,P01930,45,Central,High school,Full-time
+1931,P01931,64,North,Some college,Unemployed
+1932,P01932,39,West,Some college,Unemployed
+1933,P01933,50,East,Some college,Unemployed
+1934,P01934,25,West,High school,Unemployed
+1935,P01935,35,West,Degree,Unemployed
+1936,P01936,48,South,Some college,Unemployed
+1937,P01937,40,East,High school,Unemployed
+1938,P01938,22,North,Degree,Full-time
+1939,P01939,20,Central,Some college,Unemployed
+1940,P01940,20,East,Less than high school,Unemployed
+1941,P01941,34,Central,High school,Full-time
+1942,P01942,40,North,High school,Unemployed
+1943,P01943,33,South,Degree,Unemployed
+1944,P01944,62,East,Degree,Full-time
+1945,P01945,37,North,Degree,Unemployed
+1946,P01946,27,Central,Less than high school,Unemployed
+1947,P01947,59,North,Degree,Unemployed
+1948,P01948,52,South,Some college,Unemployed
+1949,P01949,46,North,Some college,Full-time
+1950,P01950,34,West,High school,Unemployed
+1951,P01951,21,East,Some college,Unemployed
+1952,P01952,47,North,Degree,Unemployed
+1953,P01953,63,West,High school,Unemployed
+1954,P01954,46,South,Degree,Full-time
+1955,P01955,41,East,Some college,Unemployed
+1956,P01956,63,East,Some college,Unemployed
+1957,P01957,48,South,Less than high school,Unemployed
+1958,P01958,47,East,High school,Part-time
+1959,P01959,51,North,High school,Part-time
+1960,P01960,45,North,Some college,Part-time
+1961,P01961,19,South,Some college,Unemployed
+1962,P01962,60,North,High school,Unemployed
+1963,P01963,60,East,High school,Unemployed
+1964,P01964,36,Central,Degree,Unemployed
+1965,P01965,54,East,Less than high school,Full-time
+1966,P01966,26,East,High school,Part-time
+1967,P01967,39,East,Less than high school,Unemployed
+1968,P01968,24,Central,Some college,Unemployed
+1969,P01969,45,West,Less than high school,Unemployed
+1970,P01970,61,East,High school,Part-time
+1971,P01971,29,East,Some college,Unemployed
+1972,P01972,56,South,Some college,Unemployed
+1973,P01973,34,Central,High school,Unemployed
+1974,P01974,31,West,Less than high school,Unemployed
+1975,P01975,36,South,High school,Part-time
+1976,P01976,32,North,Less than high school,Unemployed
+1977,P01977,61,North,Less than high school,Unemployed
+1978,P01978,37,West,Less than high school,Unemployed
+1979,P01979,60,South,High school,Unemployed
+1980,P01980,21,West,Less than high school,Unemployed
+1981,P01981,41,East,Some college,Full-time
+1982,P01982,44,East,Some college,Unemployed
+1983,P01983,35,North,Some college,Unemployed
+1984,P01984,33,East,High school,Full-time
+1985,P01985,24,West,Some college,Unemployed
+1986,P01986,37,South,High school,Unemployed
+1987,P01987,47,West,Some college,Unemployed
+1988,P01988,64,Central,Less than high school,Unemployed
+1989,P01989,56,East,Degree,Unemployed
+1990,P01990,19,East,Less than high school,Unemployed
+1991,P01991,30,South,Less than high school,Unemployed
+1992,P01992,54,East,Some college,Unemployed
+1993,P01993,41,North,High school,Unemployed
+1994,P01994,63,West,High school,Part-time
+1995,P01995,52,West,Some college,Unemployed
+1996,P01996,58,North,Some college,Part-time
+1997,P01997,20,Central,Degree,Unemployed
+1998,P01998,21,North,Some college,Unemployed
+1999,P01999,26,Central,Degree,Unemployed
+2000,P02000,42,North,Less than high school,Unemployed
+2001,P02001,60,East,Some college,Unemployed
+2002,P02002,62,North,Less than high school,Full-time
+2003,P02003,48,West,Degree,Unemployed
+2004,P02004,23,North,Degree,Part-time
+2005,P02005,23,North,High school,Full-time
+2006,P02006,24,Central,Some college,Part-time
+2007,P02007,28,North,Some college,Unemployed
+2008,P02008,34,South,High school,Unemployed
+2009,P02009,56,West,High school,Full-time
+2010,P02010,27,East,High school,Full-time
+2011,P02011,45,Central,Some college,Part-time
+2012,P02012,58,Central,Some college,Unemployed
+2013,P02013,49,North,High school,Part-time
+2014,P02014,51,Central,High school,Unemployed
+2015,P02015,21,North,Less than high school,Full-time
+2016,P02016,61,North,Less than high school,Part-time
+2017,P02017,42,Central,Some college,Part-time
+2018,P02018,26,Central,Some college,Part-time
+2019,P02019,23,South,High school,Part-time
+2020,P02020,23,North,High school,Unemployed
+2021,P02021,63,West,High school,Unemployed
+2022,P02022,62,Central,High school,Unemployed
+2023,P02023,55,North,High school,Unemployed
+2024,P02024,24,East,Some college,Full-time
+2025,P02025,64,South,Some college,Unemployed
+2026,P02026,45,South,Some college,Unemployed
+2027,P02027,37,South,Some college,Unemployed
+2028,P02028,39,North,Some college,Unemployed
+2029,P02029,49,Central,Some college,Unemployed
+2030,P02030,47,West,High school,Unemployed
+2031,P02031,39,East,High school,Unemployed
+2032,P02032,50,South,High school,Unemployed
+2033,P02033,61,West,Some college,Unemployed
+2034,P02034,64,North,High school,Unemployed
+2035,P02035,36,East,Some college,Unemployed
+2036,P02036,31,East,Degree,Unemployed
+2037,P02037,23,East,Some college,Unemployed
+2038,P02038,45,East,Less than high school,Unemployed
+2039,P02039,23,West,Less than high school,Full-time
+2040,P02040,35,West,High school,Part-time
+2041,P02041,46,West,High school,Unemployed
+2042,P02042,59,West,Some college,Part-time
+2043,P02043,58,West,High school,Unemployed
+2044,P02044,26,East,Degree,Unemployed
+2045,P02045,29,Central,High school,Unemployed
+2046,P02046,23,East,Some college,Unemployed
+2047,P02047,54,West,Some college,Unemployed
+2048,P02048,37,South,Some college,Part-time
+2049,P02049,28,South,High school,Unemployed
+2050,P02050,29,South,High school,Part-time
+2051,P02051,57,East,High school,Unemployed
+2052,P02052,58,South,Some college,Unemployed
+2053,P02053,60,West,Some college,Unemployed
+2054,P02054,49,West,High school,Full-time
+2055,P02055,23,North,Degree,Unemployed
+2056,P02056,21,West,High school,Unemployed
+2057,P02057,61,North,Some college,Unemployed
+2058,P02058,28,North,Some college,Unemployed
+2059,P02059,35,East,Degree,Unemployed
+2060,P02060,64,Central,Degree,Unemployed
+2061,P02061,30,South,Less than high school,Unemployed
+2062,P02062,55,East,Less than high school,Unemployed
+2063,P02063,20,South,Degree,Unemployed
+2064,P02064,24,North,High school,Unemployed
+2065,P02065,61,East,Less than high school,Unemployed
+2066,P02066,48,West,Degree,Part-time
+2067,P02067,37,Central,Less than high school,Full-time
+2068,P02068,62,Central,Degree,Part-time
+2069,P02069,61,East,Less than high school,Part-time
+2070,P02070,52,North,Some college,Unemployed
+2071,P02071,20,West,Some college,Unemployed
+2072,P02072,18,Central,High school,Unemployed
+2073,P02073,60,North,Some college,Unemployed
+2074,P02074,54,South,High school,Part-time
+2075,P02075,31,South,Some college,Part-time
+2076,P02076,57,West,Less than high school,Part-time
+2077,P02077,48,Central,Some college,Part-time
+2078,P02078,50,South,High school,Part-time
+2079,P02079,20,North,Degree,Unemployed
+2080,P02080,46,Central,High school,Part-time
+2081,P02081,30,West,Some college,Unemployed
+2082,P02082,36,East,Some college,Unemployed
+2083,P02083,39,Central,Some college,Unemployed
+2084,P02084,54,North,High school,Part-time
+2085,P02085,41,North,Degree,Unemployed
+2086,P02086,20,Central,Degree,Unemployed
+2087,P02087,46,Central,High school,Part-time
+2088,P02088,43,West,Some college,Unemployed
+2089,P02089,22,Central,Degree,Unemployed
+2090,P02090,39,West,High school,Unemployed
+2091,P02091,39,North,Some college,Part-time
+2092,P02092,23,East,Degree,Unemployed
+2093,P02093,50,West,High school,Unemployed
+2094,P02094,20,East,Degree,Full-time
+2095,P02095,63,South,Some college,Unemployed
+2096,P02096,28,North,Degree,Unemployed
+2097,P02097,51,South,High school,Unemployed
+2098,P02098,54,South,Some college,Unemployed
+2099,P02099,57,East,High school,Unemployed
+2100,P02100,57,North,High school,Full-time
+2101,P02101,57,North,Some college,Full-time
+2102,P02102,56,Central,Some college,Unemployed
+2103,P02103,31,West,High school,Full-time
+2104,P02104,64,South,High school,Unemployed
+2105,P02105,28,North,Some college,Part-time
+2106,P02106,55,Central,Degree,Part-time
+2107,P02107,61,South,High school,Unemployed
+2108,P02108,31,North,Some college,Unemployed
+2109,P02109,63,North,High school,Part-time
+2110,P02110,56,West,Degree,Unemployed
+2111,P02111,19,Central,High school,Unemployed
+2112,P02112,53,West,High school,Unemployed
+2113,P02113,37,West,Degree,Part-time
+2114,P02114,62,South,High school,Unemployed
+2115,P02115,19,South,High school,Unemployed
+2116,P02116,45,East,Some college,Part-time
+2117,P02117,28,West,Degree,Full-time
+2118,P02118,49,South,High school,Unemployed
+2119,P02119,58,North,Degree,Unemployed
+2120,P02120,62,Central,High school,Unemployed
+2121,P02121,33,East,Degree,Unemployed
+2122,P02122,51,North,High school,Part-time
+2123,P02123,22,South,Some college,Unemployed
+2124,P02124,65,Central,High school,Unemployed
+2125,P02125,35,West,Degree,Unemployed
+2126,P02126,43,West,Some college,Unemployed
+2127,P02127,44,Central,Some college,Full-time
+2128,P02128,59,South,High school,Part-time
+2129,P02129,39,Central,Less than high school,Unemployed
+2130,P02130,43,East,Some college,Unemployed
+2131,P02131,45,West,Some college,Part-time
+2132,P02132,22,South,Degree,Part-time
+2133,P02133,30,West,Some college,Part-time
+2134,P02134,35,North,High school,Part-time
+2135,P02135,44,West,Degree,Unemployed
+2136,P02136,34,South,Degree,Unemployed
+2137,P02137,21,East,High school,Full-time
+2138,P02138,23,Central,High school,Part-time
+2139,P02139,36,East,Less than high school,Unemployed
+2140,P02140,64,Central,High school,Unemployed
+2141,P02141,62,West,High school,Unemployed
+2142,P02142,53,West,High school,Part-time
+2143,P02143,26,Central,High school,Full-time
+2144,P02144,57,West,High school,Unemployed
+2145,P02145,42,West,Some college,Unemployed
+2146,P02146,19,South,High school,Full-time
+2147,P02147,20,East,High school,Part-time
+2148,P02148,31,West,High school,Unemployed
+2149,P02149,39,West,Some college,Full-time
+2150,P02150,37,South,High school,Unemployed
+2151,P02151,48,Central,High school,Unemployed
+2152,P02152,21,North,Some college,Unemployed
+2153,P02153,59,North,Some college,Part-time
+2154,P02154,50,North,High school,Part-time
+2155,P02155,21,East,High school,Unemployed
+2156,P02156,26,Central,High school,Unemployed
+2157,P02157,26,East,High school,Unemployed
+2158,P02158,55,Central,High school,Part-time
+2159,P02159,34,North,Some college,Unemployed
+2160,P02160,59,Central,High school,Unemployed
+2161,P02161,42,East,Less than high school,Part-time
+2162,P02162,55,West,Some college,Unemployed
+2163,P02163,49,South,High school,Unemployed
+2164,P02164,27,West,Some college,Part-time
+2165,P02165,24,East,Some college,Full-time
+2166,P02166,22,North,High school,Unemployed
+2167,P02167,24,Central,Some college,Part-time
+2168,P02168,49,West,Some college,Unemployed
+2169,P02169,46,South,Some college,Full-time
+2170,P02170,25,East,Some college,Unemployed
+2171,P02171,24,Central,High school,Part-time
+2172,P02172,59,West,High school,Unemployed
+2173,P02173,40,West,High school,Unemployed
+2174,P02174,36,South,Some college,Unemployed
+2175,P02175,30,South,High school,Part-time
+2176,P02176,33,South,Degree,Unemployed
+2177,P02177,25,Central,Some college,Unemployed
+2178,P02178,59,East,High school,Unemployed
+2179,P02179,40,South,Less than high school,Unemployed
+2180,P02180,25,East,High school,Unemployed
+2181,P02181,38,Central,Some college,Part-time
+2182,P02182,62,West,Some college,Unemployed
+2183,P02183,62,South,Less than high school,Unemployed
+2184,P02184,19,Central,Degree,Unemployed
+2185,P02185,19,South,High school,Unemployed
+2186,P02186,36,East,High school,Unemployed
+2187,P02187,37,Central,Less than high school,Unemployed
+2188,P02188,31,West,Degree,Part-time
+2189,P02189,24,West,Some college,Unemployed
+2190,P02190,46,North,High school,Unemployed
+2191,P02191,39,West,Less than high school,Unemployed
+2192,P02192,27,Central,Some college,Unemployed
+2193,P02193,36,South,High school,Part-time
+2194,P02194,35,West,High school,Unemployed
+2195,P02195,58,South,Degree,Unemployed
+2196,P02196,21,South,High school,Part-time
+2197,P02197,27,East,High school,Part-time
+2198,P02198,18,Central,Some college,Unemployed
+2199,P02199,45,South,High school,Unemployed
+2200,P02200,39,South,High school,Full-time
+2201,P02201,55,Central,Some college,Unemployed
+2202,P02202,63,West,Some college,Unemployed
+2203,P02203,58,North,Some college,Part-time
+2204,P02204,65,Central,Some college,Part-time
+2205,P02205,47,Central,Some college,Unemployed
+2206,P02206,33,East,Less than high school,Unemployed
+2207,P02207,33,North,High school,Unemployed
+2208,P02208,33,Central,High school,Unemployed
+2209,P02209,44,North,Some college,Unemployed
+2210,P02210,25,Central,Degree,Unemployed
+2211,P02211,20,North,Less than high school,Unemployed
+2212,P02212,59,East,High school,Part-time
+2213,P02213,64,East,Less than high school,Full-time
+2214,P02214,24,South,Some college,Unemployed
+2215,P02215,56,Central,Some college,Part-time
+2216,P02216,44,East,Some college,Part-time
+2217,P02217,32,West,Some college,Part-time
+2218,P02218,38,Central,High school,Unemployed
+2219,P02219,18,South,Some college,Part-time
+2220,P02220,37,East,Degree,Part-time
+2221,P02221,61,Central,Degree,Unemployed
+2222,P02222,48,West,Some college,Unemployed
+2223,P02223,34,North,High school,Unemployed
+2224,P02224,19,East,High school,Unemployed
+2225,P02225,29,North,Less than high school,Unemployed
+2226,P02226,57,West,Some college,Unemployed
+2227,P02227,31,East,High school,Unemployed
+2228,P02228,63,Central,Less than high school,Unemployed
+2229,P02229,39,South,Degree,Unemployed
+2230,P02230,29,Central,High school,Unemployed
+2231,P02231,50,Central,High school,Unemployed
+2232,P02232,46,West,Some college,Unemployed
+2233,P02233,63,West,Some college,Unemployed
+2234,P02234,25,West,High school,Unemployed
+2235,P02235,36,West,Less than high school,Unemployed
+2236,P02236,49,North,High school,Full-time
+2237,P02237,29,South,High school,Unemployed
+2238,P02238,45,West,Some college,Unemployed
+2239,P02239,30,South,Less than high school,Unemployed
+2240,P02240,19,East,Degree,Unemployed
+2241,P02241,40,Central,Degree,Full-time
+2242,P02242,41,East,Less than high school,Part-time
+2243,P02243,21,Central,High school,Unemployed
+2244,P02244,36,North,High school,Part-time
+2245,P02245,53,East,Less than high school,Unemployed
+2246,P02246,32,South,High school,Unemployed
+2247,P02247,33,South,Some college,Unemployed
+2248,P02248,44,Central,Some college,Unemployed
+2249,P02249,52,West,High school,Unemployed
+2250,P02250,54,East,Some college,Unemployed
+2251,P02251,35,West,High school,Part-time
+2252,P02252,29,West,High school,Unemployed
+2253,P02253,39,South,Degree,Unemployed
+2254,P02254,51,South,High school,Part-time
+2255,P02255,43,North,Some college,Unemployed
+2256,P02256,52,North,Some college,Part-time
+2257,P02257,47,South,Some college,Unemployed
+2258,P02258,52,Central,Some college,Unemployed
+2259,P02259,18,West,High school,Full-time
+2260,P02260,39,East,Less than high school,Unemployed
+2261,P02261,45,East,Some college,Part-time
+2262,P02262,38,East,Less than high school,Unemployed
+2263,P02263,65,West,Some college,Unemployed
+2264,P02264,32,East,High school,Unemployed
+2265,P02265,53,Central,Degree,Unemployed
+2266,P02266,41,North,High school,Unemployed
+2267,P02267,60,West,Degree,Unemployed
+2268,P02268,50,South,High school,Part-time
+2269,P02269,50,West,Some college,Part-time
+2270,P02270,56,East,Degree,Unemployed
+2271,P02271,37,North,High school,Unemployed
+2272,P02272,39,West,High school,Part-time
+2273,P02273,33,North,High school,Unemployed
+2274,P02274,57,Central,Some college,Unemployed
+2275,P02275,38,North,High school,Full-time
+2276,P02276,31,North,High school,Unemployed
+2277,P02277,20,Central,High school,Unemployed
+2278,P02278,35,West,High school,Full-time
+2279,P02279,18,Central,Less than high school,Unemployed
+2280,P02280,19,Central,High school,Part-time
+2281,P02281,38,North,Some college,Part-time
+2282,P02282,59,South,Degree,Unemployed
+2283,P02283,36,South,High school,Unemployed
+2284,P02284,59,South,Some college,Unemployed
+2285,P02285,56,North,High school,Part-time
+2286,P02286,45,East,High school,Unemployed
+2287,P02287,38,South,Less than high school,Unemployed
+2288,P02288,30,East,High school,Part-time
+2289,P02289,18,South,Degree,Unemployed
+2290,P02290,57,North,Some college,Part-time
+2291,P02291,20,South,High school,Part-time
+2292,P02292,47,South,Some college,Unemployed
+2293,P02293,60,West,High school,Unemployed
+2294,P02294,50,South,High school,Unemployed
+2295,P02295,52,North,Some college,Unemployed
+2296,P02296,49,South,Some college,Unemployed
+2297,P02297,46,Central,High school,Unemployed
+2298,P02298,46,North,High school,Unemployed
+2299,P02299,42,North,High school,Full-time
+2300,P02300,58,Central,High school,Unemployed
+2301,P02301,51,West,Some college,Part-time
+2302,P02302,53,West,Some college,Unemployed
+2303,P02303,40,North,Some college,Part-time
+2304,P02304,25,Central,High school,Unemployed
+2305,P02305,39,West,Some college,Part-time
+2306,P02306,29,East,High school,Part-time
+2307,P02307,29,West,Less than high school,Unemployed
+2308,P02308,42,South,High school,Unemployed
+2309,P02309,46,West,Degree,Full-time
+2310,P02310,53,West,Some college,Part-time
+2311,P02311,44,South,High school,Full-time
+2312,P02312,59,East,Some college,Unemployed
+2313,P02313,32,South,High school,Unemployed
+2314,P02314,20,East,Degree,Part-time
+2315,P02315,65,Central,Less than high school,Unemployed
+2316,P02316,37,East,Some college,Unemployed
+2317,P02317,41,South,High school,Unemployed
+2318,P02318,27,West,Some college,Full-time
+2319,P02319,25,South,Less than high school,Unemployed
+2320,P02320,60,Central,Some college,Part-time
+2321,P02321,61,North,Some college,Unemployed
+2322,P02322,37,East,High school,Part-time
+2323,P02323,21,North,Some college,Unemployed
+2324,P02324,51,East,Less than high school,Unemployed
+2325,P02325,64,West,High school,Part-time
+2326,P02326,48,East,High school,Unemployed
+2327,P02327,37,East,Some college,Unemployed
+2328,P02328,42,Central,High school,Unemployed
+2329,P02329,54,East,Degree,Unemployed
+2330,P02330,46,North,Less than high school,Unemployed
+2331,P02331,43,North,Degree,Unemployed
+2332,P02332,39,Central,High school,Full-time
+2333,P02333,29,North,Some college,Unemployed
+2334,P02334,62,Central,Less than high school,Unemployed
+2335,P02335,29,Central,High school,Unemployed
+2336,P02336,59,West,High school,Unemployed
+2337,P02337,38,South,High school,Unemployed
+2338,P02338,64,Central,Degree,Part-time
+2339,P02339,47,Central,Less than high school,Unemployed
+2340,P02340,49,Central,Some college,Unemployed
+2341,P02341,36,Central,Degree,Unemployed
+2342,P02342,63,South,High school,Unemployed
+2343,P02343,20,East,Some college,Part-time
+2344,P02344,26,East,Degree,Unemployed
+2345,P02345,48,Central,Less than high school,Unemployed
+2346,P02346,46,North,Less than high school,Part-time
+2347,P02347,25,East,High school,Part-time
+2348,P02348,52,East,Less than high school,Unemployed
+2349,P02349,40,Central,High school,Unemployed
+2350,P02350,24,East,Less than high school,Unemployed
+2351,P02351,27,Central,High school,Unemployed
+2352,P02352,24,North,High school,Part-time
+2353,P02353,64,South,Degree,Unemployed
+2354,P02354,31,East,Some college,Unemployed
+2355,P02355,59,South,High school,Unemployed
+2356,P02356,29,South,High school,Unemployed
+2357,P02357,34,East,High school,Unemployed
+2358,P02358,54,Central,Some college,Unemployed
+2359,P02359,57,East,High school,Unemployed
+2360,P02360,52,Central,Degree,Unemployed
+2361,P02361,21,West,Less than high school,Unemployed
+2362,P02362,27,Central,Some college,Unemployed
+2363,P02363,19,West,Some college,Unemployed
+2364,P02364,18,Central,High school,Part-time
+2365,P02365,65,West,High school,Unemployed
+2366,P02366,59,West,Some college,Unemployed
+2367,P02367,34,South,Some college,Unemployed
+2368,P02368,40,East,High school,Unemployed
+2369,P02369,20,West,High school,Unemployed
+2370,P02370,42,West,High school,Full-time
+2371,P02371,29,North,Some college,Unemployed
+2372,P02372,23,Central,Degree,Part-time
+2373,P02373,24,North,High school,Unemployed
+2374,P02374,27,Central,High school,Full-time
+2375,P02375,40,South,High school,Unemployed
+2376,P02376,43,South,High school,Unemployed
+2377,P02377,19,South,Degree,Part-time
+2378,P02378,23,East,Some college,Unemployed
+2379,P02379,53,Central,High school,Unemployed
+2380,P02380,53,West,High school,Unemployed
+2381,P02381,19,West,High school,Unemployed
+2382,P02382,35,Central,High school,Part-time
+2383,P02383,62,East,High school,Part-time
+2384,P02384,27,West,Degree,Unemployed
+2385,P02385,52,East,High school,Unemployed
+2386,P02386,46,North,High school,Unemployed
+2387,P02387,27,South,Degree,Unemployed
+2388,P02388,32,North,Some college,Unemployed
+2389,P02389,45,West,Some college,Full-time
+2390,P02390,34,Central,Less than high school,Unemployed
+2391,P02391,40,South,Less than high school,Part-time
+2392,P02392,29,North,Less than high school,Unemployed
+2393,P02393,44,West,High school,Part-time
+2394,P02394,31,West,Some college,Part-time
+2395,P02395,53,South,Some college,Full-time
+2396,P02396,23,Central,Less than high school,Unemployed
+2397,P02397,40,North,High school,Unemployed
+2398,P02398,18,West,Less than high school,Unemployed
+2399,P02399,59,West,Some college,Unemployed
+2400,P02400,40,Central,High school,Unemployed
+2401,P02401,58,East,Some college,Unemployed
+2402,P02402,57,South,High school,Unemployed
+2403,P02403,57,South,Some college,Unemployed
+2404,P02404,54,North,High school,Unemployed
+2405,P02405,37,South,High school,Unemployed
+2406,P02406,50,North,Degree,Unemployed
+2407,P02407,31,South,Some college,Unemployed
+2408,P02408,60,East,Some college,Unemployed
+2409,P02409,27,Central,Degree,Unemployed
+2410,P02410,49,Central,Degree,Part-time
+2411,P02411,64,North,Degree,Unemployed
+2412,P02412,47,West,High school,Unemployed
+2413,P02413,23,East,Some college,Part-time
+2414,P02414,37,East,Degree,Part-time
+2415,P02415,39,South,High school,Unemployed
+2416,P02416,54,West,Some college,Unemployed
+2417,P02417,51,East,High school,Unemployed
+2418,P02418,38,West,Some college,Unemployed
+2419,P02419,33,Central,High school,Part-time
+2420,P02420,35,South,Some college,Unemployed
+2421,P02421,38,East,Some college,Unemployed
+2422,P02422,31,North,Less than high school,Unemployed
+2423,P02423,41,North,High school,Part-time
+2424,P02424,60,West,High school,Full-time
+2425,P02425,60,East,High school,Part-time
+2426,P02426,23,West,High school,Unemployed
+2427,P02427,62,North,Degree,Unemployed
+2428,P02428,29,Central,High school,Full-time
+2429,P02429,20,North,Some college,Full-time
+2430,P02430,36,West,High school,Full-time
+2431,P02431,34,Central,High school,Unemployed
+2432,P02432,60,North,Degree,Unemployed
+2433,P02433,33,North,High school,Part-time
+2434,P02434,24,North,Some college,Unemployed
+2435,P02435,61,East,High school,Unemployed
+2436,P02436,57,Central,Degree,Unemployed
+2437,P02437,50,North,Less than high school,Unemployed
+2438,P02438,42,Central,Less than high school,Part-time
+2439,P02439,28,North,Some college,Unemployed
+2440,P02440,25,North,Less than high school,Unemployed
+2441,P02441,28,Central,High school,Unemployed
+2442,P02442,30,West,Less than high school,Unemployed
+2443,P02443,29,East,High school,Unemployed
+2444,P02444,61,East,Degree,Unemployed
+2445,P02445,58,Central,High school,Unemployed
+2446,P02446,60,West,Some college,Unemployed
+2447,P02447,32,South,High school,Unemployed
+2448,P02448,22,West,High school,Unemployed
+2449,P02449,43,Central,Some college,Unemployed
+2450,P02450,24,East,Degree,Unemployed
+2451,P02451,53,South,High school,Part-time
+2452,P02452,63,East,Some college,Unemployed
+2453,P02453,18,West,High school,Unemployed
+2454,P02454,51,South,Some college,Unemployed
+2455,P02455,34,North,Some college,Unemployed
+2456,P02456,50,East,Some college,Unemployed
+2457,P02457,42,North,Less than high school,Part-time
+2458,P02458,24,Central,High school,Unemployed
+2459,P02459,37,East,Some college,Unemployed
+2460,P02460,64,Central,High school,Part-time
+2461,P02461,44,West,High school,Unemployed
+2462,P02462,29,North,High school,Unemployed
+2463,P02463,53,North,Some college,Unemployed
+2464,P02464,54,Central,Some college,Unemployed
+2465,P02465,37,West,High school,Full-time
+2466,P02466,39,North,Less than high school,Full-time
+2467,P02467,19,Central,Less than high school,Part-time
+2468,P02468,37,South,Less than high school,Unemployed
+2469,P02469,48,North,High school,Unemployed
+2470,P02470,48,North,High school,Unemployed
+2471,P02471,64,South,Degree,Unemployed
+2472,P02472,24,North,Less than high school,Unemployed
+2473,P02473,43,North,High school,Unemployed
+2474,P02474,36,Central,High school,Unemployed
+2475,P02475,33,Central,Some college,Unemployed
+2476,P02476,31,South,Some college,Full-time
+2477,P02477,31,Central,Degree,Unemployed
+2478,P02478,19,West,Some college,Unemployed
+2479,P02479,22,East,High school,Unemployed
+2480,P02480,44,East,Degree,Unemployed
+2481,P02481,58,North,Some college,Unemployed
+2482,P02482,64,Central,Some college,Unemployed
+2483,P02483,29,Central,Some college,Unemployed
+2484,P02484,36,North,High school,Unemployed
+2485,P02485,21,South,High school,Full-time
+2486,P02486,26,East,Some college,Unemployed
+2487,P02487,63,Central,Some college,Unemployed
+2488,P02488,23,Central,Some college,Unemployed
+2489,P02489,51,South,High school,Unemployed
+2490,P02490,37,East,Some college,Unemployed
+2491,P02491,25,South,High school,Part-time
+2492,P02492,43,South,High school,Unemployed
+2493,P02493,22,East,Degree,Unemployed
+2494,P02494,26,West,Less than high school,Unemployed
+2495,P02495,59,North,High school,Unemployed
+2496,P02496,28,North,Some college,Unemployed
+2497,P02497,42,East,Degree,Part-time
+2498,P02498,21,East,High school,Part-time
+2499,P02499,62,North,Some college,Full-time
+2500,P02500,49,East,Degree,Unemployed
+2501,P02501,65,West,Degree,Part-time
+2502,P02502,36,South,High school,Full-time
+2503,P02503,28,West,High school,Part-time
+2504,P02504,46,West,Some college,Part-time
+2505,P02505,28,Central,High school,Unemployed
+2506,P02506,29,North,Less than high school,Full-time
+2507,P02507,46,West,Some college,Unemployed
+2508,P02508,18,North,High school,Unemployed
+2509,P02509,62,South,High school,Full-time
+2510,P02510,46,South,Degree,Unemployed
+2511,P02511,30,South,Some college,Unemployed
+2512,P02512,37,South,Some college,Full-time
+2513,P02513,36,East,High school,Unemployed
+2514,P02514,54,East,Some college,Unemployed
+2515,P02515,45,East,High school,Unemployed
+2516,P02516,65,North,Some college,Unemployed
+2517,P02517,63,Central,High school,Part-time
+2518,P02518,18,East,Degree,Unemployed
+2519,P02519,25,West,Degree,Full-time
+2520,P02520,21,North,High school,Unemployed
+2521,P02521,50,North,Some college,Part-time
+2522,P02522,26,East,Some college,Unemployed
+2523,P02523,50,East,Degree,Unemployed
+2524,P02524,20,South,Less than high school,Unemployed
+2525,P02525,41,North,Degree,Unemployed
+2526,P02526,50,Central,High school,Unemployed
+2527,P02527,28,South,High school,Full-time
+2528,P02528,39,North,Degree,Unemployed
+2529,P02529,54,South,Some college,Unemployed
+2530,P02530,56,Central,Less than high school,Unemployed
+2531,P02531,50,East,Less than high school,Full-time
+2532,P02532,49,South,High school,Unemployed
+2533,P02533,54,Central,High school,Unemployed
+2534,P02534,44,East,Less than high school,Unemployed
+2535,P02535,45,South,High school,Unemployed
+2536,P02536,35,North,Some college,Unemployed
+2537,P02537,64,East,Some college,Part-time
+2538,P02538,38,Central,High school,Unemployed
+2539,P02539,44,North,Some college,Unemployed
+2540,P02540,55,West,Less than high school,Unemployed
+2541,P02541,54,Central,Some college,Part-time
+2542,P02542,59,South,High school,Unemployed
+2543,P02543,55,West,Less than high school,Part-time
+2544,P02544,43,Central,High school,Unemployed
+2545,P02545,45,Central,Some college,Part-time
+2546,P02546,40,South,Some college,Unemployed
+2547,P02547,28,West,Some college,Unemployed
+2548,P02548,36,Central,Some college,Unemployed
+2549,P02549,62,North,Some college,Part-time
+2550,P02550,59,West,Some college,Part-time
+2551,P02551,22,North,High school,Unemployed
+2552,P02552,18,South,High school,Unemployed
+2553,P02553,36,East,High school,Unemployed
+2554,P02554,28,West,High school,Unemployed
+2555,P02555,53,North,Some college,Unemployed
+2556,P02556,47,North,Some college,Unemployed
+2557,P02557,29,North,High school,Part-time
+2558,P02558,19,South,Some college,Part-time
+2559,P02559,51,East,High school,Part-time
+2560,P02560,44,East,High school,Part-time
+2561,P02561,20,North,Some college,Part-time
+2562,P02562,25,Central,Some college,Part-time
+2563,P02563,60,South,High school,Unemployed
+2564,P02564,65,Central,Degree,Unemployed
+2565,P02565,39,West,Some college,Unemployed
+2566,P02566,56,Central,High school,Unemployed
+2567,P02567,32,Central,Some college,Unemployed
+2568,P02568,28,North,High school,Unemployed
+2569,P02569,55,South,Some college,Unemployed
+2570,P02570,57,West,Some college,Part-time
+2571,P02571,53,West,Some college,Unemployed
+2572,P02572,47,South,Some college,Unemployed
+2573,P02573,28,West,Some college,Unemployed
+2574,P02574,33,West,Some college,Unemployed
+2575,P02575,39,North,Less than high school,Unemployed
+2576,P02576,20,Central,Degree,Part-time
+2577,P02577,38,South,High school,Unemployed
+2578,P02578,51,West,Less than high school,Full-time
+2579,P02579,52,West,High school,Unemployed
+2580,P02580,28,North,Some college,Unemployed
+2581,P02581,22,South,Some college,Unemployed
+2582,P02582,18,East,High school,Part-time
+2583,P02583,47,South,High school,Unemployed
+2584,P02584,62,East,Some college,Full-time
+2585,P02585,19,Central,High school,Part-time
+2586,P02586,58,South,High school,Part-time
+2587,P02587,63,West,High school,Part-time
+2588,P02588,65,North,Some college,Part-time
+2589,P02589,61,Central,High school,Full-time
+2590,P02590,41,North,Degree,Unemployed
+2591,P02591,58,South,High school,Unemployed
+2592,P02592,57,South,Some college,Part-time
+2593,P02593,38,West,Degree,Unemployed
+2594,P02594,34,West,Some college,Unemployed
+2595,P02595,63,South,Degree,Unemployed
+2596,P02596,18,East,Less than high school,Part-time
+2597,P02597,65,Central,High school,Unemployed
+2598,P02598,41,North,Less than high school,Unemployed
+2599,P02599,64,Central,High school,Unemployed
+2600,P02600,57,North,Less than high school,Unemployed
+2601,P02601,29,North,Degree,Unemployed
+2602,P02602,28,Central,Less than high school,Unemployed
+2603,P02603,51,South,High school,Part-time
+2604,P02604,44,South,Less than high school,Unemployed
+2605,P02605,53,Central,Some college,Part-time
+2606,P02606,41,Central,High school,Unemployed
+2607,P02607,43,East,Degree,Unemployed
+2608,P02608,42,Central,High school,Unemployed
+2609,P02609,19,Central,Less than high school,Unemployed
+2610,P02610,54,West,Some college,Unemployed
+2611,P02611,47,South,Less than high school,Part-time
+2612,P02612,46,West,High school,Part-time
+2613,P02613,63,East,Less than high school,Part-time
+2614,P02614,42,West,Some college,Unemployed
+2615,P02615,61,East,High school,Part-time
+2616,P02616,25,East,High school,Part-time
+2617,P02617,19,South,Some college,Unemployed
+2618,P02618,50,South,High school,Part-time
+2619,P02619,52,East,Some college,Unemployed
+2620,P02620,42,East,High school,Unemployed
+2621,P02621,34,West,Some college,Unemployed
+2622,P02622,48,West,High school,Part-time
+2623,P02623,35,West,Less than high school,Unemployed
+2624,P02624,57,North,Some college,Unemployed
+2625,P02625,62,West,Some college,Full-time
+2626,P02626,43,Central,Less than high school,Unemployed
+2627,P02627,55,West,High school,Unemployed
+2628,P02628,46,West,High school,Unemployed
+2629,P02629,65,East,Degree,Unemployed
+2630,P02630,25,West,Some college,Full-time
+2631,P02631,35,East,Some college,Unemployed
+2632,P02632,31,East,High school,Part-time
+2633,P02633,62,West,High school,Unemployed
+2634,P02634,56,Central,High school,Unemployed
+2635,P02635,38,East,High school,Unemployed
+2636,P02636,40,West,Some college,Unemployed
+2637,P02637,34,North,Some college,Unemployed
+2638,P02638,28,East,Some college,Unemployed
+2639,P02639,43,South,High school,Unemployed
+2640,P02640,50,East,Some college,Unemployed
+2641,P02641,46,South,High school,Unemployed
+2642,P02642,62,West,Degree,Part-time
+2643,P02643,21,Central,High school,Full-time
+2644,P02644,36,East,High school,Part-time
+2645,P02645,54,West,Some college,Unemployed
+2646,P02646,38,North,Degree,Unemployed
+2647,P02647,43,West,Some college,Unemployed
+2648,P02648,48,West,High school,Unemployed
+2649,P02649,27,South,Degree,Part-time
+2650,P02650,34,South,High school,Unemployed
+2651,P02651,18,South,Some college,Unemployed
+2652,P02652,60,East,High school,Unemployed
+2653,P02653,21,North,High school,Unemployed
+2654,P02654,36,South,High school,Part-time
+2655,P02655,36,Central,High school,Full-time
+2656,P02656,61,West,High school,Unemployed
+2657,P02657,49,North,Degree,Full-time
+2658,P02658,40,Central,High school,Part-time
+2659,P02659,65,Central,Some college,Full-time
+2660,P02660,48,North,Some college,Part-time
+2661,P02661,47,Central,High school,Unemployed
+2662,P02662,57,North,Some college,Part-time
+2663,P02663,57,South,Some college,Unemployed
+2664,P02664,45,East,Some college,Unemployed
+2665,P02665,31,North,Degree,Unemployed
+2666,P02666,24,South,Degree,Unemployed
+2667,P02667,25,South,Some college,Unemployed
+2668,P02668,39,South,Some college,Full-time
+2669,P02669,62,South,High school,Full-time
+2670,P02670,19,North,Less than high school,Unemployed
+2671,P02671,50,West,Degree,Unemployed
+2672,P02672,51,South,High school,Part-time
+2673,P02673,51,Central,Less than high school,Unemployed
+2674,P02674,51,Central,Degree,Unemployed
+2675,P02675,59,Central,High school,Unemployed
+2676,P02676,65,North,High school,Unemployed
+2677,P02677,63,Central,Degree,Unemployed
+2678,P02678,39,Central,Degree,Unemployed
+2679,P02679,65,North,High school,Unemployed
+2680,P02680,46,East,High school,Unemployed
+2681,P02681,54,North,Some college,Unemployed
+2682,P02682,59,South,Degree,Unemployed
+2683,P02683,19,East,Less than high school,Part-time
+2684,P02684,33,East,High school,Unemployed
+2685,P02685,24,Central,High school,Unemployed
+2686,P02686,25,East,Some college,Unemployed
+2687,P02687,27,East,High school,Unemployed
+2688,P02688,47,South,High school,Unemployed
+2689,P02689,35,Central,High school,Unemployed
+2690,P02690,61,West,High school,Unemployed
+2691,P02691,58,South,Degree,Unemployed
+2692,P02692,21,West,Some college,Unemployed
+2693,P02693,58,North,Less than high school,Unemployed
+2694,P02694,27,Central,Less than high school,Unemployed
+2695,P02695,35,East,Degree,Full-time
+2696,P02696,65,North,Less than high school,Unemployed
+2697,P02697,38,South,Degree,Part-time
+2698,P02698,32,East,Some college,Unemployed
+2699,P02699,28,East,Less than high school,Unemployed
+2700,P02700,64,East,Less than high school,Part-time
+2701,P02701,21,East,High school,Unemployed
+2702,P02702,21,South,High school,Full-time
+2703,P02703,54,West,Some college,Unemployed
+2704,P02704,47,West,Some college,Unemployed
+2705,P02705,38,East,High school,Unemployed
+2706,P02706,24,North,Less than high school,Part-time
+2707,P02707,24,Central,Some college,Unemployed
+2708,P02708,19,North,High school,Part-time
+2709,P02709,27,Central,Degree,Full-time
+2710,P02710,31,West,High school,Unemployed
+2711,P02711,60,North,Degree,Full-time
+2712,P02712,55,West,High school,Unemployed
+2713,P02713,47,Central,Less than high school,Unemployed
+2714,P02714,26,South,Degree,Unemployed
+2715,P02715,18,North,High school,Unemployed
+2716,P02716,27,East,High school,Unemployed
+2717,P02717,41,South,Degree,Unemployed
+2718,P02718,20,North,Less than high school,Unemployed
+2719,P02719,41,North,High school,Unemployed
+2720,P02720,32,Central,Less than high school,Full-time
+2721,P02721,24,North,Some college,Unemployed
+2722,P02722,63,West,Degree,Unemployed
+2723,P02723,29,Central,High school,Unemployed
+2724,P02724,18,South,High school,Unemployed
+2725,P02725,38,South,Degree,Unemployed
+2726,P02726,44,Central,Less than high school,Part-time
+2727,P02727,47,West,Degree,Unemployed
+2728,P02728,49,West,Some college,Unemployed
+2729,P02729,29,West,High school,Part-time
+2730,P02730,59,South,Less than high school,Unemployed
+2731,P02731,42,North,Some college,Unemployed
+2732,P02732,57,West,Some college,Full-time
+2733,P02733,39,South,High school,Unemployed
+2734,P02734,22,West,Some college,Unemployed
+2735,P02735,24,West,High school,Unemployed
+2736,P02736,55,East,Less than high school,Unemployed
+2737,P02737,33,Central,Some college,Unemployed
+2738,P02738,60,Central,Degree,Part-time
+2739,P02739,55,East,Less than high school,Part-time
+2740,P02740,18,South,Some college,Unemployed
+2741,P02741,51,East,Some college,Unemployed
+2742,P02742,64,West,Some college,Part-time
+2743,P02743,28,Central,Less than high school,Unemployed
+2744,P02744,55,East,High school,Full-time
+2745,P02745,40,East,Some college,Part-time
+2746,P02746,18,South,Some college,Unemployed
+2747,P02747,21,East,High school,Unemployed
+2748,P02748,20,Central,Some college,Unemployed
+2749,P02749,29,West,Less than high school,Part-time
+2750,P02750,48,Central,High school,Part-time
+2751,P02751,37,East,Degree,Unemployed
+2752,P02752,20,West,Less than high school,Unemployed
+2753,P02753,22,North,High school,Part-time
+2754,P02754,19,South,High school,Unemployed
+2755,P02755,44,North,Degree,Full-time
+2756,P02756,49,Central,Less than high school,Unemployed
+2757,P02757,26,North,Less than high school,Unemployed
+2758,P02758,27,East,Some college,Unemployed
+2759,P02759,33,North,Some college,Unemployed
+2760,P02760,26,Central,Some college,Part-time
+2761,P02761,53,West,Degree,Part-time
+2762,P02762,21,North,Some college,Full-time
+2763,P02763,22,West,Some college,Unemployed
+2764,P02764,23,West,Some college,Unemployed
+2765,P02765,65,South,Some college,Unemployed
+2766,P02766,49,North,High school,Unemployed
+2767,P02767,21,Central,Less than high school,Full-time
+2768,P02768,60,West,Some college,Unemployed
+2769,P02769,64,South,Some college,Part-time
+2770,P02770,29,Central,High school,Full-time
+2771,P02771,62,East,High school,Unemployed
+2772,P02772,27,South,High school,Unemployed
+2773,P02773,29,Central,High school,Unemployed
+2774,P02774,64,Central,High school,Unemployed
+2775,P02775,43,South,Some college,Part-time
+2776,P02776,19,North,Some college,Unemployed
+2777,P02777,58,East,Degree,Unemployed
+2778,P02778,45,West,Some college,Unemployed
+2779,P02779,54,South,Degree,Unemployed
+2780,P02780,24,Central,High school,Part-time
+2781,P02781,61,North,Less than high school,Unemployed
+2782,P02782,64,South,High school,Part-time
+2783,P02783,55,South,High school,Unemployed
+2784,P02784,32,East,Degree,Unemployed
+2785,P02785,49,East,Some college,Part-time
+2786,P02786,39,North,Some college,Unemployed
+2787,P02787,47,South,Some college,Unemployed
+2788,P02788,24,South,Less than high school,Unemployed
+2789,P02789,22,South,Degree,Unemployed
+2790,P02790,52,North,Degree,Unemployed
+2791,P02791,62,West,Some college,Unemployed
+2792,P02792,61,East,Some college,Full-time
+2793,P02793,31,South,Some college,Part-time
+2794,P02794,37,East,Degree,Part-time
+2795,P02795,32,North,Some college,Unemployed
+2796,P02796,61,South,High school,Unemployed
+2797,P02797,60,North,Degree,Unemployed
+2798,P02798,49,East,Degree,Unemployed
+2799,P02799,26,South,High school,Part-time
+2800,P02800,49,South,Some college,Part-time
+2801,P02801,47,East,High school,Unemployed
+2802,P02802,40,North,Degree,Part-time
+2803,P02803,18,Central,Degree,Unemployed
+2804,P02804,36,West,High school,Unemployed
+2805,P02805,40,East,Degree,Unemployed
+2806,P02806,29,North,Some college,Unemployed
+2807,P02807,35,West,High school,Unemployed
+2808,P02808,44,North,Less than high school,Part-time
+2809,P02809,25,South,Some college,Unemployed
+2810,P02810,29,Central,Less than high school,Unemployed
+2811,P02811,31,Central,High school,Unemployed
+2812,P02812,47,Central,Some college,Unemployed
+2813,P02813,53,Central,Degree,Unemployed
+2814,P02814,54,West,Degree,Unemployed
+2815,P02815,39,North,Degree,Unemployed
+2816,P02816,65,North,Some college,Part-time
+2817,P02817,46,Central,Some college,Unemployed
+2818,P02818,38,South,Some college,Full-time
+2819,P02819,52,Central,Degree,Part-time
+2820,P02820,19,West,Some college,Unemployed
+2821,P02821,58,South,High school,Unemployed
+2822,P02822,50,Central,High school,Part-time
+2823,P02823,18,North,Some college,Part-time
+2824,P02824,55,South,Some college,Part-time
+2825,P02825,63,North,High school,Full-time
+2826,P02826,27,West,High school,Unemployed
+2827,P02827,41,Central,High school,Part-time
+2828,P02828,31,East,Some college,Unemployed
+2829,P02829,30,West,Less than high school,Unemployed
+2830,P02830,35,Central,Less than high school,Part-time
+2831,P02831,56,South,Degree,Unemployed
+2832,P02832,61,Central,Some college,Unemployed
+2833,P02833,52,South,Some college,Unemployed
+2834,P02834,32,South,High school,Unemployed
+2835,P02835,51,South,High school,Part-time
+2836,P02836,25,East,Degree,Unemployed
+2837,P02837,48,South,High school,Full-time
+2838,P02838,32,East,High school,Part-time
+2839,P02839,62,Central,High school,Unemployed
+2840,P02840,22,South,High school,Unemployed
+2841,P02841,48,North,Degree,Unemployed
+2842,P02842,42,North,Some college,Unemployed
+2843,P02843,38,East,Degree,Full-time
+2844,P02844,63,North,Degree,Full-time
+2845,P02845,57,West,Some college,Part-time
+2846,P02846,57,Central,Less than high school,Unemployed
+2847,P02847,42,South,Some college,Unemployed
+2848,P02848,28,East,High school,Full-time
+2849,P02849,52,West,High school,Part-time
+2850,P02850,44,Central,High school,Unemployed
+2851,P02851,53,North,Some college,Full-time
+2852,P02852,64,Central,Less than high school,Unemployed
+2853,P02853,54,Central,Degree,Full-time
+2854,P02854,38,North,High school,Part-time
+2855,P02855,54,South,High school,Unemployed
+2856,P02856,42,West,Less than high school,Unemployed
+2857,P02857,54,North,High school,Unemployed
+2858,P02858,56,North,Less than high school,Part-time
+2859,P02859,38,East,Some college,Unemployed
+2860,P02860,45,North,High school,Unemployed
+2861,P02861,29,South,Degree,Unemployed
+2862,P02862,32,South,Some college,Unemployed
+2863,P02863,57,North,Degree,Unemployed
+2864,P02864,57,Central,High school,Unemployed
+2865,P02865,56,West,Some college,Unemployed
+2866,P02866,26,Central,Degree,Unemployed
+2867,P02867,52,South,Some college,Unemployed
+2868,P02868,50,Central,High school,Part-time
+2869,P02869,47,South,Some college,Unemployed
+2870,P02870,61,West,High school,Unemployed
+2871,P02871,25,West,Some college,Unemployed
+2872,P02872,35,West,Some college,Unemployed
+2873,P02873,35,East,Some college,Unemployed
+2874,P02874,28,West,Some college,Part-time
+2875,P02875,41,West,High school,Unemployed
+2876,P02876,62,Central,High school,Full-time
+2877,P02877,37,South,Degree,Full-time
+2878,P02878,60,West,High school,Unemployed
+2879,P02879,34,North,High school,Unemployed
+2880,P02880,43,South,Some college,Unemployed
+2881,P02881,46,Central,High school,Part-time
+2882,P02882,24,East,High school,Unemployed
+2883,P02883,18,South,Some college,Part-time
+2884,P02884,40,West,Less than high school,Part-time
+2885,P02885,54,Central,High school,Unemployed
+2886,P02886,24,Central,High school,Part-time
+2887,P02887,19,East,High school,Part-time
+2888,P02888,32,North,Some college,Unemployed
+2889,P02889,62,West,Some college,Part-time
+2890,P02890,55,East,High school,Unemployed
+2891,P02891,32,Central,High school,Unemployed
+2892,P02892,59,North,High school,Part-time
+2893,P02893,34,North,Some college,Full-time
+2894,P02894,20,East,High school,Unemployed
+2895,P02895,38,East,High school,Unemployed
+2896,P02896,41,South,Some college,Unemployed
+2897,P02897,32,East,Some college,Part-time
+2898,P02898,41,Central,High school,Unemployed
+2899,P02899,37,East,High school,Unemployed
+2900,P02900,20,South,Some college,Part-time
+2901,P02901,36,North,Degree,Unemployed
+2902,P02902,60,East,High school,Full-time
+2903,P02903,26,South,Some college,Part-time
+2904,P02904,63,East,Some college,Unemployed
+2905,P02905,22,West,Less than high school,Unemployed
+2906,P02906,20,West,Degree,Part-time
+2907,P02907,43,West,Degree,Part-time
+2908,P02908,59,South,Degree,Part-time
+2909,P02909,50,South,Degree,Unemployed
+2910,P02910,36,Central,Some college,Unemployed
+2911,P02911,46,East,Some college,Unemployed
+2912,P02912,38,North,High school,Unemployed
+2913,P02913,50,North,Less than high school,Unemployed
+2914,P02914,42,South,Degree,Part-time
+2915,P02915,50,Central,Some college,Unemployed
+2916,P02916,36,West,Some college,Unemployed
+2917,P02917,64,South,Less than high school,Unemployed
+2918,P02918,31,South,Degree,Part-time
+2919,P02919,19,North,Less than high school,Part-time
+2920,P02920,20,East,Some college,Unemployed
+2921,P02921,65,West,High school,Unemployed
+2922,P02922,29,North,Less than high school,Full-time
+2923,P02923,43,Central,Degree,Part-time
+2924,P02924,39,Central,Some college,Unemployed
+2925,P02925,49,West,High school,Unemployed
+2926,P02926,20,Central,Some college,Unemployed
+2927,P02927,55,Central,Some college,Unemployed
+2928,P02928,58,Central,Degree,Unemployed
+2929,P02929,28,East,High school,Unemployed
+2930,P02930,41,East,Degree,Unemployed
+2931,P02931,21,South,High school,Part-time
+2932,P02932,57,Central,Some college,Unemployed
+2933,P02933,37,South,High school,Full-time
+2934,P02934,54,South,High school,Unemployed
+2935,P02935,28,Central,Less than high school,Unemployed
+2936,P02936,49,South,Some college,Unemployed
+2937,P02937,37,West,High school,Full-time
+2938,P02938,46,North,High school,Unemployed
+2939,P02939,18,West,Some college,Part-time
+2940,P02940,27,Central,Degree,Unemployed
+2941,P02941,31,South,High school,Unemployed
+2942,P02942,20,North,Degree,Part-time
+2943,P02943,41,North,Less than high school,Unemployed
+2944,P02944,60,Central,Less than high school,Full-time
+2945,P02945,53,North,Degree,Full-time
+2946,P02946,19,West,Degree,Unemployed
+2947,P02947,37,North,Some college,Unemployed
+2948,P02948,56,East,High school,Unemployed
+2949,P02949,28,North,High school,Unemployed
+2950,P02950,52,East,Some college,Unemployed
+2951,P02951,22,West,High school,Unemployed
+2952,P02952,54,North,Some college,Part-time
+2953,P02953,43,West,High school,Unemployed
+2954,P02954,30,South,Some college,Unemployed
+2955,P02955,62,West,Some college,Unemployed
+2956,P02956,48,South,Degree,Unemployed
+2957,P02957,33,North,High school,Unemployed
+2958,P02958,26,West,Degree,Unemployed
+2959,P02959,19,West,High school,Part-time
+2960,P02960,54,East,Less than high school,Part-time
+2961,P02961,60,Central,Some college,Unemployed
+2962,P02962,31,Central,Degree,Unemployed
+2963,P02963,22,South,Less than high school,Part-time
+2964,P02964,55,South,Degree,Part-time
+2965,P02965,47,North,Some college,Unemployed
+2966,P02966,59,West,High school,Part-time
+2967,P02967,59,West,High school,Part-time
+2968,P02968,45,East,Some college,Unemployed
+2969,P02969,26,North,Some college,Part-time
+2970,P02970,37,Central,High school,Unemployed
+2971,P02971,19,South,Degree,Full-time
+2972,P02972,35,Central,High school,Part-time
+2973,P02973,24,North,Some college,Part-time
+2974,P02974,35,North,High school,Unemployed
+2975,P02975,30,South,Some college,Unemployed
+2976,P02976,39,Central,High school,Unemployed
+2977,P02977,63,North,Some college,Part-time
+2978,P02978,31,Central,Some college,Part-time
+2979,P02979,23,West,Some college,Full-time
+2980,P02980,36,South,Less than high school,Full-time
+2981,P02981,30,North,Degree,Unemployed
+2982,P02982,40,South,Some college,Unemployed
+2983,P02983,33,West,Some college,Unemployed
+2984,P02984,63,North,High school,Part-time
+2985,P02985,64,Central,High school,Unemployed
+2986,P02986,27,Central,Degree,Full-time
+2987,P02987,61,East,High school,Unemployed
+2988,P02988,50,Central,Some college,Unemployed
+2989,P02989,57,South,Some college,Part-time
+2990,P02990,41,West,High school,Unemployed
+2991,P02991,29,South,Degree,Unemployed
+2992,P02992,25,East,High school,Full-time
+2993,P02993,51,East,Less than high school,Full-time
+2994,P02994,40,South,Degree,Unemployed
+2995,P02995,27,West,High school,Unemployed
+2996,P02996,47,East,Some college,Unemployed
+2997,P02997,59,South,High school,Unemployed
+2998,P02998,21,West,Some college,Unemployed
+2999,P02999,47,North,Less than high school,Full-time
+3000,P03000,61,South,High school,Part-time
+3001,P00101,63,Central,High school,Unemployed
+3002,P00102,21,North,High school,Unemployed
+3003,P00103,47,East,Less than high school,Unemployed
+3004,P00104,44,East,Less than high school,Full-time
+3005,P00105,45,North,High school,Unemployed
+3006,P00106,50,North,Less than high school,Unemployed
+3007,P00107,47,West,Some college,Part-time
+3008,P00108,34,South,Degree,Unemployed
+3009,P00109,18,South,Some college,Part-time
+3010,P00110,52,South,Some college,Part-time
+3011,P00111,22,West,Some college,Unemployed
+3012,P00112,55,East,Degree,Full-time
+3013,P00113,51,East,High school,Part-time
+3014,P00114,20,North,Degree,Unemployed
+3015,P00115,56,West,High school,Part-time

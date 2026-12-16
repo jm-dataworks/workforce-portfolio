@@ -1,0 +1,5 @@
+filename,relative_path,size_bytes,record_count,column_count,sha256
+enrollments.csv,data/raw/enrollments.csv,356769,4225,10,4285fd6ca3b141cb47c8305294f288eaf3b80b29c83040c586511f6db8760411
+outcomes.csv,data/raw/outcomes.csv,135860,3130,7,108ab8f63b48f00564c77b1c020f09b6ab5e7a0aae44ec668ce2d03366b39b2d
+participants.csv,data/raw/participants.csv,133899,3015,6,45981311f603700b5edd2ace6e5c0d1f2e1330c5421352eabbdbc5718db9356d
+providers.csv,data/raw/providers.csv,873,16,5,414efffc719deab8bfb5b766bf136b5c919030e2d99942b9614a431c9c035734
