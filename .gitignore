@@ -57,6 +57,5 @@ ANALYST_NOTES.md
 # Local environment snapshot
 /requirements-local.txt
 
-
-
-
+# Generated staging database and associated temporary files
+data/staging/workforce_ingested.sqlite*

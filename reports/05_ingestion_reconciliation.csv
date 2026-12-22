@@ -1,0 +1,5 @@
+dataset,source_records,destination_records,difference,status,run_at_utc
+participants,3015,3015,0,PASS,2026-12-21T21:01:41.672319+00:00
+providers,16,16,0,PASS,2026-12-21T21:01:41.672319+00:00
+enrollments,4225,4225,0,PASS,2026-12-21T21:01:41.672319+00:00
+outcomes,3130,3130,0,PASS,2026-12-21T21:01:41.672319+00:00
