@@ -1,0 +1,5 @@
+dataset,source_records,destination_records,difference,status,run_at_utc,actual_records,_merge,reported_vs_actual_difference,source_vs_actual_difference,audit_pass,audit_status
+enrollments,4225,4225,0,PASS,2026-12-21 21:01:41.672319+00:00,4225,both,0,0,True,PASS
+outcomes,3130,3130,0,PASS,2026-12-21 21:01:41.672319+00:00,3130,both,0,0,True,PASS
+participants,3015,3015,0,PASS,2026-12-21 21:01:41.672319+00:00,3015,both,0,0,True,PASS
+providers,16,16,0,PASS,2026-12-21 21:01:41.672319+00:00,16,both,0,0,True,PASS
