@@ -1,0 +1,4 @@
+join_stage,record_count,additional_records,inflation_pct
+Original enrollment dataset,4225,0,0.0
+Unrestricted participant join,4234,9,0.21
+Validated participant join,4225,0,0.0

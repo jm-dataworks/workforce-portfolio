@@ -1,0 +1,5 @@
+dataset,primary_key,total_columns,total_rows,unique_ids,excess_records,excess_pct
+participants,participant_id,6,3015,3000,15,0.5
+providers,provider_id,5,16,16,0,0.0
+enrollments,enrollment_id,10,4225,4200,25,0.59
+outcomes,followup_id,7,3130,3110,20,0.64

@@ -1,0 +1,17 @@
+dataset,variable,null_count,blank_count,total_missing,missing_pct
+enrollments,source_row_id,0,0,0,0.0
+enrollments,enrollment_id,0,0,0,0.0
+enrollments,participant_id,0,0,0,0.0
+enrollments,provider_id,0,0,0,0.0
+enrollments,program,0,0,0,0.0
+enrollments,start_date,0,0,0,0.0
+enrollments,end_date,0,48,48,1.14
+enrollments,status,0,0,0,0.0
+enrollments,service_cost,0,0,0,0.0
+enrollments,service_hours,0,0,0,0.0
+participants,source_row_id,0,0,0,0.0
+participants,participant_id,0,0,0,0.0
+participants,age_at_intake,0,0,0,0.0
+participants,home_region,0,10,10,0.33
+participants,education_level,0,0,0,0.0
+participants,employment_at_intake,0,0,0,0.0

@@ -1,0 +1,4 @@
+relationship,total_records,unmatched_before,unmatched_after,resolved_records,unmatched_pct_before,unmatched_pct_after,resolved_pct
+Enrollments to participants,4225,56,15,41,1.33,0.36,73.21
+Enrollments to providers,4225,10,10,0,0.24,0.24,0.0
+Outcomes to enrollments,3130,15,15,0,0.48,0.48,0.0
