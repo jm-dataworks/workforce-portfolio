@@ -59,3 +59,6 @@ ANALYST_NOTES.md
 
 # Generated staging database and associated temporary files
 data/staging/workforce_ingested.sqlite*
+
+# Tableau recovery files
+*.twbr
