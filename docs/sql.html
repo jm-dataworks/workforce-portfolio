@@ -1,0 +1,215 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>SQL | Jessica Meckes Analytics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SQL &amp; Relational Data Validation</h1>
+        <p>
+            Data Profiling, Referential Integrity,
+            and Cross-Platform Reconciliation
+        </p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="tableau.html">Tableau</a>
+        <a href="python.html">Python</a>
+        <a href="sql.html" aria-current="page">SQL</a>
+    </nav>
+
+    <main>
+
+        <p class="notice">
+            <strong>Synthetic data &mdash;
+                illustrative purposes only.</strong>
+            No actual individuals or organizations
+            are represented.
+        </p>
+
+        <section>
+            <h2>Analytical Approach</h2>
+
+            <p>
+                SQL provides an independent approach to
+                validating findings generated through
+                Python and pandas.
+            </p>
+
+            <p>
+                Queries are executed against a SQLite
+                staging database using a read-only
+                connection. Results are retrieved through
+                Python and compared with previously
+                generated validation reports.
+            </p>
+        </section>
+
+        <section>
+            <h2>Source Inventory and Duplicate Assessment</h2>
+
+            <p>
+                A Common Table Expression (CTE) combines
+                summaries from four source tables to
+                evaluate record counts, distinct identifiers,
+                excess records, and duplicate identifier rates.
+            </p>
+
+            <h3>SQL techniques demonstrated</h3>
+
+            <ul>
+                <li>Common Table Expressions (CTEs)</li>
+                <li>COUNT and COUNT DISTINCT</li>
+                <li>UNION ALL</li>
+                <li>Calculated fields and column aliases</li>
+                <li>Defensive denominator handling with NULLIF</li>
+            </ul>
+
+            <div class="metrics">
+                <div class="metric">
+                    <strong>10,386</strong>
+                    Source records
+                </div>
+
+                <div class="metric">
+                    <strong>60</strong>
+                    Excess identifier records
+                </div>
+
+                <div class="metric">
+                    <strong>0.58%</strong>
+                    Overall excess record rate
+                </div>
+            </div>
+
+            <p>
+                SQL source inventory results agree with
+                the corresponding Python-generated summary.
+            </p>
+
+            <p>
+                <a class="button"
+                   href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/sql/04_my_source_inventory.sql">
+                    View SQL query
+                </a>
+            </p>
+
+            <p>
+                <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/reports/04_sql_source_inventory.csv">
+                    View SQL output
+                </a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Participant Referential Integrity</h2>
+
+            <p>
+                This query investigates whether enrollment
+                records reference existing participant
+                identifiers before and after string
+                standardization.
+            </p>
+
+            <p>
+                NOT EXISTS is used to test reference
+                membership without introducing additional
+                rows through an unrestricted join.
+            </p>
+
+            <h3>SQL techniques demonstrated</h3>
+
+            <ul>
+                <li>Correlated subqueries</li>
+                <li>Anti-join logic using NOT EXISTS</li>
+                <li>Table aliases</li>
+                <li>Conditional flags using CASE WHEN</li>
+                <li>Identifier normalization using UPPER and TRIM</li>
+                <li>Aggregate validation</li>
+            </ul>
+
+            <div class="metrics">
+                <div class="metric">
+                    <strong>56</strong>
+                    Unmatched before
+                </div>
+
+                <div class="metric">
+                    <strong>15</strong>
+                    Unmatched after
+                </div>
+
+                <div class="metric">
+                    <strong>41</strong>
+                    Exceptions resolved
+                </div>
+            </div>
+
+            <p>
+                SQL reproduced the participant matching
+                results from the Python relational
+                integrity assessment.
+            </p>
+
+            <p>
+                <a class="button"
+                   href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/sql/05_my_participant_integrity.sql">
+                    View SQL query
+                </a>
+            </p>
+
+            <p>
+                <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/reports/05_sql_participant_integrity.csv">
+                    View SQL output
+                </a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Cross-Platform Validation</h2>
+
+            <p>
+                Independent implementations help identify
+                inconsistencies in analytical logic,
+                aggregation, and data handling.
+            </p>
+
+            <p>
+                The SQL and Python results agree for
+                the source inventory and participant
+                identifier integrity checks demonstrated
+                in this project.
+            </p>
+
+            <p>
+                These checks do not establish that all
+                remaining data quality issues have been
+                resolved. Further SQL validation and
+                transformation work will expand the project.
+            </p>
+
+            <a class="button" href="python.html">
+                Explore Python validation
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        Jessica Meckes | Workforce Development
+        Analytics Portfolio
+    </footer>
+
+</body>
+</html>

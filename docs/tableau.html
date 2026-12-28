@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Tableau | Jessica Meckes Analytics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tableau Dashboards</h1>
+        <p>Pipeline Monitoring &amp; Data Quality Assessment</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="tableau.html" aria-current="page">Tableau</a>
+        <a href="python.html">Python</a>
+        <a href="sql.html">SQL</a>
+    </nav>
+
+    <main>
+
+        <p class="notice">
+            <strong>Synthetic data &mdash;
+                illustrative purposes only.</strong>
+            No actual individuals or organizations
+            are represented.
+        </p>
+
+        <section>
+            <h2>Workforce Development: Ingestion Audit</h2>
+
+            <p>
+                Monitors the reliability of a Python-based
+                ingestion pipeline by comparing original
+                source record counts with independently
+                verified destination counts.
+            </p>
+
+            <h3>Key findings</h3>
+
+            <ul>
+                <li>10,386 source records assessed.</li>
+                <li>All four datasets passed reconciliation.</li>
+                <li>Zero record count discrepancies.</li>
+            </ul>
+
+            <p>
+                Successful record count reconciliation
+                confirms that the expected number of records
+                arrived, but does not establish that every
+                record is accurate or complete.
+            </p>
+
+            <a class="button"
+               href="https://public.tableau.com/views/WorkforceDevelopment-IngestionAudit/IngestionAudit"
+               target="_blank"
+               rel="noopener noreferrer">
+                Open Ingestion Audit Dashboard
+            </a>
+        </section>
+
+        <section>
+            <h2>Workforce Development:
+                Data Quality Assessment</h2>
+
+            <p>
+                Examines duplicate identifiers, excess record
+                rates, relational integrity, and the impact
+                of join validation on record counts.
+            </p>
+
+            <h3>Key findings</h3>
+
+            <ul>
+                <li>60 excess duplicate identifier records.</li>
+                <li>Overall excess record rate of 0.58%.</li>
+                <li>41 of 81 initial relationship exceptions
+                    resolved through identifier
+                    standardization.</li>
+                <li>40 relationship exceptions remained.</li>
+                <li>Join validation prevented nine
+                    additional records from being introduced.</li>
+            </ul>
+
+            <p>
+                Relationship exceptions represent failed
+                relationship checks rather than distinct
+                affected records. Standardization and
+                join validation are assessed before
+                implementing a complete cleaning pipeline.
+            </p>
+
+            <a class="button"
+               href="https://public.tableau.com/shared/TNPKCKSPJ?:display_count=n&amp;:origin=viz_share_link"
+               target="_blank"
+               rel="noopener noreferrer">
+                Open Data Quality Dashboard
+            </a>
+        </section>
+
+        <section>
+            <h2>Dashboard Design and Validation</h2>
+
+            <p>
+                Both dashboards use calculated fields,
+                interactive filters, dynamic tooltips,
+                consistent formatting, and summary
+                key performance indicators.
+            </p>
+
+            <p>
+                Filters are scoped to the appropriate
+                data sources to prevent unrelated
+                measures from changing unintentionally.
+                Dashboard values were checked against
+                supporting Python validation reports.
+            </p>
+
+            <a href="https://public.tableau.com/app/profile/j.me1456/vizzes">
+                Visit my Tableau Public profile
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        Jessica Meckes | Workforce Development
+        Analytics Portfolio
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Python &amp; Jupyter | Jessica Meckes Analytics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Python &amp; Jupyter</h1>
+        <p>
+            Data Engineering, Reproducible Analysis,
+            and Quality Assurance
+        </p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="tableau.html">Tableau</a>
+        <a href="python.html" aria-current="page">Python</a>
+        <a href="sql.html">SQL</a>
+    </nav>
+
+    <main>
+
+        <p class="notice">
+            <strong>Synthetic data &mdash;
+                illustrative purposes only.</strong>
+            No actual individuals or organizations
+            are represented.
+        </p>
+
+        <section>
+            <h2>Analytical Approach</h2>
+
+            <p>
+                This project uses Python, pandas, Jupyter,
+                and SQLite to investigate data quality,
+                establish reproducible ingestion workflows,
+                and independently validate analytical
+                outputs.
+            </p>
+
+            <p>
+                Interactive notebooks document exploratory
+                analysis and analytical decisions, while
+                standalone Python scripts support repeatable
+                processing and verification.
+            </p>
+        </section>
+
+        <section>
+            <h2>Source Data Provenance</h2>
+
+            <p>
+                A source manifest records file information
+                and checksums for four synthetic source
+                datasets. A separate verification script
+                confirms that the source files have not
+                changed relative to the manifest.
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/python/00_source_manifest.py">
+                        Source manifest script
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/python/00_verify_sources.py">
+                        Source verification script
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/reports/00_source_manifest.csv">
+                        Source manifest report
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <h2>Jupyter Notebooks</h2>
+
+        <div class="grid">
+
+            <section>
+                <h3>01. Source Data Exploration</h3>
+
+                <p>
+                    Profiles the four source datasets,
+                    examines record counts and identifiers,
+                    and establishes the initial source
+                    inventory.
+                </p>
+
+                <a class="button"
+                   href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/notebooks/01_source_data_exploration.ipynb">
+                    View notebook
+                </a>
+            </section>
+
+            <section>
+                <h3>02. Data Quality Assessment</h3>
+
+                <p>
+                    Investigates duplicate identifiers,
+                    missing values, inconsistent categories,
+                    and potential data quality exceptions.
+                </p>
+
+                <a class="button"
+                   href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/notebooks/02_data_quality_assessment.ipynb">
+                    View notebook
+                </a>
+            </section>
+
+            <section>
+                <h3>03. Relational Integrity</h3>
+
+                <p>
+                    Evaluates unmatched identifiers,
+                    conditional missingness, standardization,
+                    and join cardinality.
+                </p>
+
+                <a class="button"
+                   href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/notebooks/03_relational_integrity.ipynb">
+                    View notebook
+                </a>
+            </section>
+
+            <section>
+                <h3>04. Ingestion Reconciliation</h3>
+
+                <p>
+                    Independently verifies the SQLite
+                    staging database, reconciles record
+                    counts, and inspects database schema.
+                </p>
+
+                <a class="button"
+                   href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/notebooks/04_ingestion_reconciliation.ipynb">
+                    View notebook
+                </a>
+            </section>
+
+        </div>
+
+        <section>
+            <h2>Reusable Ingestion Pipeline</h2>
+
+            <p>
+                A standalone Python pipeline loads four
+                source CSV files into a SQLite staging
+                database. The pipeline records execution
+                information and reconciles source and
+                destination record counts.
+            </p>
+
+            <div class="metrics">
+                <div class="metric">
+                    <strong>10,386</strong>
+                    Records ingested
+                </div>
+
+                <div class="metric">
+                    <strong>4 / 4</strong>
+                    Datasets reconciled
+                </div>
+
+                <div class="metric">
+                    <strong>0</strong>
+                    Record count discrepancies
+                </div>
+            </div>
+
+            <h3>Supporting materials</h3>
+
+            <ul>
+                <li>
+                    <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/python/05_my_ingestion_pipeline.py">
+                        Python ingestion pipeline
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/reports/05_ingestion_reconciliation.csv">
+                        Pipeline reconciliation report
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/reports/04_independent_ingestion_audit.csv">
+                        Independent ingestion audit
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/jm-dataworks/workforce-portfolio/blob/main/reports/04_database_schema.csv">
+                        Database schema report
+                    </a>
+                </li>
+            </ul>
+
+            <a class="button" href="tableau.html">
+                Explore corresponding dashboards
+            </a>
+        </section>
+
+        <section>
+            <h2>Selected Data Quality Findings</h2>
+
+            <ul>
+                <li>
+                    Identified 60 excess duplicate
+                    identifier records.
+                </li>
+
+                <li>
+                    Resolved 41 relationship exceptions
+                    through identifier standardization.
+                </li>
+
+                <li>
+                    Identified 40 remaining relationship
+                    exceptions requiring further investigation.
+                </li>
+
+                <li>
+                    Demonstrated how join validation
+                    prevented nine additional records
+                    from being introduced.
+                </li>
+            </ul>
+
+            <p>
+                Relationship exception counts represent
+                failed relationship checks, not necessarily
+                distinct affected records.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        Jessica Meckes | Workforce Development
+        Analytics Portfolio
+    </footer>
+
+</body>
+</html>
