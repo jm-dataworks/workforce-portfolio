@@ -1,0 +1,5 @@
+dataset,total_rows,unique_ids,excess_records,excess_pct
+enrollments,4225,4200,25,0.59
+outcomes,3130,3110,20,0.64
+participants,3015,3000,15,0.5
+providers,16,16,0,0.0
