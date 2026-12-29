@@ -62,3 +62,10 @@ data/staging/workforce_ingested.sqlite*
 
 # Tableau recovery files
 *.twbr
+
+# Regenerable database artifacts
+data/raw/workforce_raw.sqlite*
+
+# Windows system files
+Thumbs.db
+Desktop.ini
